@@ -1,0 +1,874 @@
+{
+ "source": "DOF-DBM-NEDA JMC 2023-1, Annex D.2 (AAMP Review and Technical Scoring Tool), Rev 1.0. Optional data items are omitted because they are not scored.",
+ "rating_scale": [
+  {
+   "score": 0,
+   "label": "Non-compliant",
+   "guide": "The minimum information needed per section/criteria/requirement is not present",
+   "band": "0%"
+  },
+  {
+   "score": 1,
+   "label": "Minimal Compliance",
+   "guide": "Minimal information is provided and the content is lacking and disjointed",
+   "band": "1% to 24%"
+  },
+  {
+   "score": 2,
+   "label": "Partial Compliance",
+   "guide": "Some information is provided and current AM practice is vaguely documented; major revisions are recommended",
+   "band": "25% to 49%"
+  },
+  {
+   "score": 3,
+   "label": "Basic Compliance",
+   "guide": "The requirements are mostly addressed and current AM practices are observed in the narrative; with recommended enhancements for further improvement",
+   "band": "50% to 74%"
+  },
+  {
+   "score": 4,
+   "label": "High Compliance",
+   "guide": "Demonstrates high level of compliance with the requirement and AM practices are clearly documented; with minor recommended revisions",
+   "band": "75% to 99%"
+  },
+  {
+   "score": 5,
+   "label": "Full Compliance",
+   "guide": "The AAMP is fully compliant with the requirements and AM practices articulated in the narrative show high linkages with the AM objectives of the Agency",
+   "band": "100%"
+  }
+ ],
+ "threshold_pct": 50,
+ "sections": [
+  {
+   "number": 1,
+   "title": "Executive Summary",
+   "reviewer": "OP",
+   "template_heading": "1.0",
+   "criteria": [
+    {
+     "id": "1.1",
+     "title": "Format of the Executive Summary",
+     "requirements": [
+      {
+       "id": "1.1.a",
+       "text": "Provides a logical flow or summary of the key aspects of the AAMP"
+      }
+     ]
+    },
+    {
+     "id": "1.2",
+     "title": "Mandate and Role of the Agency (Sections 2.0 to 5.0)",
+     "requirements": [
+      {
+       "id": "1.2.a",
+       "text": "Narrates the mandate/role of the agency relative to the management of government assets and its key levels of service (LoS)"
+      },
+      {
+       "id": "1.2.b",
+       "text": "Documents the legal bases of the agency's mandate/role with regard to asset management (AM) and its key LoS"
+      }
+     ]
+    },
+    {
+     "id": "1.3",
+     "title": "Levels of Service (Section 5.0)",
+     "requirements": [
+      {
+       "id": "1.3.a",
+       "text": "Shows an overview of the state of the assets and the expected LoS and demand"
+      },
+      {
+       "id": "1.3.b",
+       "text": "Presents how the agency intends to meet the expected LoS and the financial implications of the same"
+      }
+     ]
+    },
+    {
+     "id": "1.4",
+     "title": "Asset Management Practice (Sections 2.0 and 3.0)",
+     "requirements": [
+      {
+       "id": "1.4.a",
+       "text": "Discusses the key AM programs and presents an explanation on the outcomes they intend to achieve"
+      }
+     ]
+    },
+    {
+     "id": "1.5",
+     "title": "Resilience Planning and Risk Management (Sections 6.0 to 9.0)",
+     "requirements": [
+      {
+       "id": "1.5.a",
+       "text": "Covers the strategic issues, natural hazard and infrastructure risks and how to deal with them"
+      }
+     ]
+    },
+    {
+     "id": "1.6",
+     "title": "Sustainability and Financial Planning (Sections 7.0 and 10.0)",
+     "requirements": [
+      {
+       "id": "1.6.a",
+       "text": "Covers practical and economically sustainable strategies to address growth and demand factors"
+      },
+      {
+       "id": "1.6.b",
+       "text": "Presents an overview of the financial forecasts and cost implications covered in the plan"
+      }
+     ]
+    },
+    {
+     "id": "1.7",
+     "title": "AM Practices and Improvement Plan (Section 11.0)",
+     "requirements": [
+      {
+       "id": "1.7.a",
+       "text": "States the tasks/actions required to improve asset management planning capability over time"
+      },
+      {
+       "id": "1.7.b",
+       "text": "Summarizes the continual improvement plan for asset management"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Introduction",
+   "reviewer": "OP",
+   "template_heading": "2.0",
+   "criteria": [
+    {
+     "id": "2.1",
+     "title": "The Agency Asset Management Plan: Purpose, Key Partners and Stakeholders",
+     "requirements": [
+      {
+       "id": "2.1.a",
+       "text": "Documents the linkages between the PGAMP, NAMP, and AAMP with the medium- and long-term strategic documents and development plans"
+      },
+      {
+       "id": "2.1.b",
+       "text": "Identifies key partners, customers, and stakeholders relevant to its assets with their role in understanding and benefiting from the AAMP"
+      },
+      {
+       "id": "2.1.c",
+       "text": "Discusses the desired outcomes of the stakeholders, and how these will be delivered"
+      }
+     ]
+    },
+    {
+     "id": "2.2",
+     "title": "The Organizational Set-up in AM and the Agency Working Group on Asset Management (WG-AM)",
+     "requirements": [
+      {
+       "id": "2.2.a",
+       "text": "Documents the agency's organizational set-up in AM"
+      },
+      {
+       "id": "2.2.b",
+       "text": "Shows the composition of the agency WG-AM"
+      },
+      {
+       "id": "2.2.c",
+       "text": "Lays down the roles of the agency WG-AM in supporting and developing maturity of practices, processes and systems in AM"
+      },
+      {
+       "id": "2.2.d",
+       "text": "Features the relationship and coordination of the agency WG-AM with the DBCC TWG-AM in the achievement of the agency's AM goals and objectives"
+      }
+     ]
+    },
+    {
+     "id": "2.3",
+     "title": "AM Objectives, Measures, and Indicators",
+     "requirements": [
+      {
+       "id": "2.3.a",
+       "text": "Discusses strategic goals and objectives and their intended outcomes"
+      },
+      {
+       "id": "2.3.b",
+       "text": "Documents asset information and data used to measure performance"
+      }
+     ]
+    },
+    {
+     "id": "2.4",
+     "title": "Our Successes, Issues, Opportunities, and Risk",
+     "requirements": [
+      {
+       "id": "2.4.a",
+       "text": "Reports successes and significant issues on asset performance and suggests approaches for the mitigation and resolution of said issues"
+      },
+      {
+       "id": "2.4.b",
+       "text": "Identifies gaps in service delivery and provides evidence and documentation on how the planning gaps were determined"
+      },
+      {
+       "id": "2.4.c",
+       "text": "Lists key strategic risks to the provision of the Agency's activity"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Asset Management Practice",
+   "reviewer": "DBM",
+   "template_heading": "3.0",
+   "criteria": [
+    {
+     "id": "3.1",
+     "title": "Linkages and Alignment with the PGAMP",
+     "requirements": [
+      {
+       "id": "3.1.a",
+       "text": "Provides a discussion of the PGAMP and the asset management principles it espouses"
+      },
+      {
+       "id": "3.1.b",
+       "text": "Presents the linkage of the AAMP and the current agency AM processes with the AM policies and strategies in the PGAMP and the NAMP 2022-2023"
+      }
+     ]
+    },
+    {
+     "id": "3.2",
+     "title": "Overview of the Agency AM Practice",
+     "requirements": [
+      {
+       "id": "3.2.a",
+       "text": "Provides an overview of the agency's AM practice components, such as policies, plans, documentation defining or guiding AM policies and strategies, data sources supporting AM decision making and capacity building efforts"
+      }
+     ]
+    },
+    {
+     "id": "3.3",
+     "title": "Agency Asset Management System (AMS)",
+     "requirements": [
+      {
+       "id": "3.3.a",
+       "text": "Documents the application of the agency's existing AMS to achieve its organization objectives"
+      }
+     ]
+    },
+    {
+     "id": "3.4",
+     "title": "Implementation of the National Asset Registry System (NARS)",
+     "requirements": [
+      {
+       "id": "3.4.a",
+       "text": "Describes the participation and involvement of the agency in the population of the NARS"
+      }
+     ]
+    },
+    {
+     "id": "3.5",
+     "title": "Capability and Capacity Building Strategies in Asset Management",
+     "requirements": [
+      {
+       "id": "3.5.a",
+       "text": "Outlines the AM responsibilities, roles, and existing and/or required competencies in the agency"
+      },
+      {
+       "id": "3.5.b",
+       "text": "Presents the agency's current and planned capacity development strategies or approach to improve or support AM practices"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "State of Agency Assets",
+   "reviewer": "BTr",
+   "template_heading": "4.0",
+   "criteria": [
+    {
+     "id": "4.1",
+     "title": "Assets Included in the AAMP",
+     "requirements": [
+      {
+       "id": "4.1.a",
+       "text": "Provides a list of non-financial assets maintained, used, and/or owned by the agency that are critical in the performance of its mandate"
+      },
+      {
+       "id": "4.1.b",
+       "text": "Describes parameters used in the identification of critical and strategically important assets included in the AAMP"
+      },
+      {
+       "id": "4.1.c",
+       "text": "Discusses accountability and validation measures to ensure correctness and completeness of asset data entries"
+      },
+      {
+       "id": "4.1.d",
+       "text": "Links the Agency Asset Management Information System with the asset data requirements of the NARS"
+      }
+     ]
+    },
+    {
+     "id": "4.2",
+     "title": "Management of Agency Asset Data",
+     "requirements": [
+      {
+       "id": "4.2.a",
+       "text": "Provides the agency policy and procedure in asset data collection, data warehousing and management, and data sharing"
+      },
+      {
+       "id": "4.2.b",
+       "text": "Identifies sources of asset data"
+      }
+     ]
+    },
+    {
+     "id": "4.3",
+     "title": "Quality of Asset Information",
+     "requirements": [
+      {
+       "id": "4.3.a",
+       "text": "Provides minimum information requested in the provided template for assets"
+      },
+      {
+       "id": "4.3.b",
+       "text": "Provides technical standards that the agency relies on to ensure completion, accuracy, consistency, reliability, and confidence of asset data and information"
+      }
+     ]
+    },
+    {
+     "id": "4.4",
+     "title": "Asset Condition",
+     "requirements": [
+      {
+       "id": "4.4.a",
+       "text": "Provides data on asset condition and usage"
+      },
+      {
+       "id": "4.4.b",
+       "text": "Defines the process for prioritizing, maintaining and preserving assets"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Levels of Service",
+   "reviewer": "DBM",
+   "template_heading": "5.0",
+   "criteria": [
+    {
+     "id": "5.1",
+     "title": "Levels of Service Drivers",
+     "requirements": [
+      {
+       "id": "5.1.a",
+       "text": "Describes the expectations and feedback of the agency's stakeholders or customers"
+      },
+      {
+       "id": "5.1.b",
+       "text": "Records legislation, policies, issuances, and/or compliance requirements regarding asset management, service delivery and performance"
+      },
+      {
+       "id": "5.1.c",
+       "text": "Defines the alignment of the agency's LoS with the strategic objectives, national key development documents, and core processes of the Agency"
+      }
+     ]
+    },
+    {
+     "id": "5.2",
+     "title": "Levels of Service Overview",
+     "requirements": [
+      {
+       "id": "5.2.a",
+       "text": "Discusses existing service delivery practices or LoS as compared with the service delivery standards of the Agency"
+      },
+      {
+       "id": "5.2.b",
+       "text": "Presents the identified opportunities for developing target LoS"
+      },
+      {
+       "id": "5.2.c",
+       "text": "Presents the known gaps and challenges in service delivery and identifies options to address said gaps"
+      },
+      {
+       "id": "5.2.d",
+       "text": "Presents the targeted desired improvements on LoS in the short, medium, and long term, including performance measurements and indicators"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Lifecycle Management Planning",
+   "reviewer": "DBM",
+   "template_heading": "6.0",
+   "criteria": [
+    {
+     "id": "6.1",
+     "title": "Lifecycle Management Systems",
+     "requirements": [
+      {
+       "id": "6.1.a",
+       "text": "Discusses the policies and practices of the agency on asset utilization"
+      },
+      {
+       "id": "6.1.b",
+       "text": "Discusses the decision-making process of asset acquisition, replacement, and/or decommissioning"
+      }
+     ]
+    },
+    {
+     "id": "6.2",
+     "title": "Agency Maintenance Plan",
+     "requirements": [
+      {
+       "id": "6.2.a",
+       "text": "Discusses the agency's plan and cost implication/forecasts for the maintenance and operations of assets"
+      },
+      {
+       "id": "6.2.b",
+       "text": "Summarizes the cost implication or forecasts of maintenance and operation plans necessary to keep the asset operation at the agreed service condition"
+      }
+     ]
+    },
+    {
+     "id": "6.3",
+     "title": "Operating and Maintenance Practices",
+     "requirements": [
+      {
+       "id": "6.3.a",
+       "text": "Discusses the agency's maintenance program and existing practices"
+      }
+     ]
+    },
+    {
+     "id": "6.4",
+     "title": "Asset Rehabilitation and Replacement Plan Considering the Age and Lives of the Agency's Assets",
+     "requirements": [
+      {
+       "id": "6.4.a",
+       "text": "Provides the separate cost estimates on asset replacement, rehabilitation, and upgrades"
+      },
+      {
+       "id": "6.4.b",
+       "text": "Documents information on asset lifecycle in relation with its rehabilitation and replacement"
+      },
+      {
+       "id": "6.4.c",
+       "text": "Indicates information on the age and lives of assets"
+      }
+     ]
+    },
+    {
+     "id": "6.5",
+     "title": "New Asset Requirements",
+     "requirements": [
+      {
+       "id": "6.5.a",
+       "text": "Discusses the decision-making process of the agency on the process of asset acquisition, replacement, and/or decommissioning"
+      }
+     ]
+    },
+    {
+     "id": "6.6",
+     "title": "Agency Disposal Plan",
+     "requirements": [
+      {
+       "id": "6.6.a",
+       "text": "Provides information on the agency's process and criteria for disposal of assets and the plan for decommissioning/disposal of assets"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Sustainable Planning",
+   "reviewer": "NEDA",
+   "template_heading": "7.0",
+   "criteria": [
+    {
+     "id": "7.1",
+     "title": "Information and Knowledge Used to Assess and Monitor Growth and Demand for Services",
+     "requirements": [
+      {
+       "id": "7.1.a",
+       "text": "Provides context for key demand drivers for services"
+      },
+      {
+       "id": "7.1.b",
+       "text": "Presents key population, demographic statistics, and projected changes"
+      },
+      {
+       "id": "7.1.c",
+       "text": "Includes development capacity/likely future development trends"
+      }
+     ]
+    },
+    {
+     "id": "7.2",
+     "title": "Growth and Demand Implications",
+     "requirements": [
+      {
+       "id": "7.2.a",
+       "text": "Discusses specific demand issues in key areas or regions"
+      },
+      {
+       "id": "7.2.b",
+       "text": "Discusses major factors/drivers such as urbanization in key areas and implication of COVID-19/pandemic, that affect growth and demand"
+      },
+      {
+       "id": "7.2.c",
+       "text": "Illustrates how demand considers the impact of climate change"
+      }
+     ]
+    },
+    {
+     "id": "7.3",
+     "title": "Sustainable Planning for Demand",
+     "requirements": [
+      {
+       "id": "7.3.a",
+       "text": "Discusses key capital initiatives in addressing growth issues"
+      },
+      {
+       "id": "7.3.b",
+       "text": "Discusses sustainability in service planning and delivery"
+      },
+      {
+       "id": "7.3.c",
+       "text": "Considers the economic sustainability of projects and assets"
+      },
+      {
+       "id": "7.3.d",
+       "text": "Identifies areas that the agency has responsibility for that will be managed differently in responding to changes in demand"
+      }
+     ]
+    },
+    {
+     "id": "7.4",
+     "title": "Sustainability Considerations in the Agency",
+     "requirements": [
+      {
+       "id": "7.4.a",
+       "text": "Outlines sustainable practices in service delivery and infrastructure within the agency's asset management system"
+      },
+      {
+       "id": "7.4.b",
+       "text": "Identifies opportunities and challenges for addressing sustainability through AAMP"
+      },
+      {
+       "id": "7.4.c",
+       "text": "Discusses strategic goals and objectives against which sustainability progress can be measured"
+      },
+      {
+       "id": "7.4.d",
+       "text": "Identifies funding requirements for projects aligned to the sustainability objectives of the agency"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Natural Hazard Resilience Planning",
+   "reviewer": "NEDA",
+   "template_heading": "8.0",
+   "criteria": [
+    {
+     "id": "8.1",
+     "title": "Understanding of the Agency's Experience/Exposure to Natural Hazard",
+     "requirements": [
+      {
+       "id": "8.1.a",
+       "text": "Discusses the foreseen risks that may affect the assets and their performance, as well as the geographical location of the assets and the vulnerabilities"
+      },
+      {
+       "id": "8.1.b",
+       "text": "Summarizes the past event analysis and lessons"
+      },
+      {
+       "id": "8.1.c",
+       "text": "Adequately describes hazard assessment for asset planning"
+      },
+      {
+       "id": "8.1.d",
+       "text": "Describes the agency's natural hazard criticality framework"
+      },
+      {
+       "id": "8.1.e",
+       "text": "Describes the likely damage that can occur because of natural events"
+      },
+      {
+       "id": "8.1.f",
+       "text": "Describes likely negative impacts on infrastructure and users of the infrastructure (delays, lives lost, etc.)"
+      }
+     ]
+    },
+    {
+     "id": "8.2",
+     "title": "Agency's Natural Hazard Risk Assessment and Planning Process",
+     "requirements": [
+      {
+       "id": "8.2.a",
+       "text": "Outlines strategies already in place to manage natural hazard risk"
+      },
+      {
+       "id": "8.2.b",
+       "text": "Outlines the roles and responsibilities of the agency in responding to and recovering from disasters"
+      },
+      {
+       "id": "8.2.c",
+       "text": "Describes the process to identify the top risks which require risk management or mitigation investment"
+      },
+      {
+       "id": "8.2.d",
+       "text": "Illustrates how disaster risk planning considers the options for managing the top risks and make recommendations on which ones require priority investment"
+      }
+     ]
+    },
+    {
+     "id": "8.3",
+     "title": "Resilience Improvement Programs",
+     "requirements": [
+      {
+       "id": "8.3.a",
+       "text": "Discusses the objectives and needs for the improvement programs"
+      },
+      {
+       "id": "8.3.b",
+       "text": "Discusses the trade-offs between investment into resilience and other programs (level of service, maintenance, and demand)"
+      }
+     ]
+    },
+    {
+     "id": "8.4",
+     "title": "Emergency Response: Process to Restore Service Outage",
+     "requirements": [
+      {
+       "id": "8.4.a",
+       "text": "Outlines the agency's process and protocol for emergency response"
+      },
+      {
+       "id": "8.4.b",
+       "text": "Describes the responsibilities and roles for the different levels in the agency"
+      }
+     ]
+    },
+    {
+     "id": "8.5",
+     "title": "Recovery, Damage Repair and Reconstruction Planning",
+     "requirements": [
+      {
+       "id": "8.5.a",
+       "text": "Defines the process for planning damage repairs and reconstruction"
+      },
+      {
+       "id": "8.5.b",
+       "text": "Demonstrates the agency's capacity to deal with post-event planning and execution"
+      }
+     ]
+    },
+    {
+     "id": "8.6",
+     "title": "Insurance of the Critical and Strategically Important Assets",
+     "requirements": [
+      {
+       "id": "8.6.a",
+       "text": "Emphasizes the National Indemnity Insurance Program (NIIP) and its impact to the agency's management of natural hazards"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Infrastructure Risk Management Planning",
+   "reviewer": "NEDA",
+   "template_heading": "9.0",
+   "criteria": [
+    {
+     "id": "9.1",
+     "title": "Understanding Risks on the Agency's Physical Assets",
+     "requirements": [
+      {
+       "id": "9.1.a",
+       "text": "Describes the risks faced by users of the agency's infrastructure and facilities"
+      },
+      {
+       "id": "9.1.b",
+       "text": "Includes a risk register"
+      },
+      {
+       "id": "9.1.c",
+       "text": "Assesses all risk categories (management, planning, delivery, and physical)"
+      },
+      {
+       "id": "9.1.d",
+       "text": "Describes the likely damage that can occur as a result of the key risks described"
+      },
+      {
+       "id": "9.1.e",
+       "text": "Describes likely negative impacts on infrastructure and users of the infrastructure (delays, lives lost, etc.)"
+      }
+     ]
+    },
+    {
+     "id": "9.2",
+     "title": "Agency's Physical Risk Assessment and Planning Process",
+     "requirements": [
+      {
+       "id": "9.2.a",
+       "text": "Outlines strategies already in place to manage infrastructure risk"
+      },
+      {
+       "id": "9.2.b",
+       "text": "Outlines the roles and responsibilities of the agency for managing the risks"
+      },
+      {
+       "id": "9.2.c",
+       "text": "Describes the process to identify the top risks which require risk management or mitigation investment"
+      },
+      {
+       "id": "9.2.d",
+       "text": "Considers the options for managing the top risks and makes recommendations on which ones require priority investment"
+      }
+     ]
+    },
+    {
+     "id": "9.3",
+     "title": "Insurance of the Critical and Strategically Important Assets",
+     "requirements": [
+      {
+       "id": "9.3.a",
+       "text": "Emphasizes the NIIP and its impact to the agency's management of infrastructure risks"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Financial Planning",
+   "reviewer": "DBM",
+   "template_heading": "10.0",
+   "criteria": [
+    {
+     "id": "10.1",
+     "title": "Financial Summary Review",
+     "requirements": [
+      {
+       "id": "10.1.a",
+       "text": "Documents the agency's financial policies and data to support the agency activities under the AAMP"
+      }
+     ]
+    },
+    {
+     "id": "10.2",
+     "title": "Cost and Funding of Our Assets",
+     "requirements": [
+      {
+       "id": "10.2.a",
+       "text": "Includes a detailed budget information to finance maintenance forecasts, purchase insurance, and the capital update program or disposal of assets"
+      }
+     ]
+    },
+    {
+     "id": "10.3",
+     "title": "Disaster Risk Finance",
+     "requirements": [
+      {
+       "id": "10.3.a",
+       "text": "Discusses the agency's approach to disaster risk financing for its assets"
+      }
+     ]
+    },
+    {
+     "id": "10.4",
+     "title": "Operations and Maintenance Investment",
+     "requirements": [
+      {
+       "id": "10.4.a",
+       "text": "Includes funding strategy and cost estimates needed to implement the agency's intended maintenance and replacement of assets update or disposal programs"
+      }
+     ]
+    },
+    {
+     "id": "10.5",
+     "title": "Capital Investment",
+     "requirements": [
+      {
+       "id": "10.5.a",
+       "text": "Includes funding strategy and cost estimates needed to implement the agency's intended AM actions on new capital investments to meet LoS requirements"
+      }
+     ]
+    },
+    {
+     "id": "10.6",
+     "title": "Financial Statements and Projections",
+     "requirements": [
+      {
+       "id": "10.6.a",
+       "text": "Includes forecasted expenditure and performance"
+      }
+     ]
+    },
+    {
+     "id": "10.7",
+     "title": "Financial Methodology and Assumptions",
+     "requirements": [
+      {
+       "id": "10.7.a",
+       "text": "Reviews the agency's financial forecasting assumptions, projections, and methodologies"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Performance Planning and Continual Improvement",
+   "reviewer": "DBM",
+   "template_heading": "11.0",
+   "criteria": [
+    {
+     "id": "11.1",
+     "title": "Purpose of Improvement Planning",
+     "requirements": [
+      {
+       "id": "11.1.a",
+       "text": "Summarizes the current state of AM practices and the overview of the improvements desired during the duration of the AAMP cycle"
+      }
+     ]
+    },
+    {
+     "id": "11.2",
+     "title": "Our Improvement Actions",
+     "requirements": [
+      {
+       "id": "11.2.a",
+       "text": "Presents the results of the maturity assessment process and links it to the desired improvement of AM practices"
+      },
+      {
+       "id": "11.2.b",
+       "text": "Features the process of documenting improvement items of the agency through the identification of improvement actions and planning"
+      }
+     ]
+    },
+    {
+     "id": "11.3",
+     "title": "Prioritizing Proposed Actions and Timetable",
+     "requirements": [
+      {
+       "id": "11.3.a",
+       "text": "Considers the MAQ administered by the WG and its results in identifying improvement actions to be delivered in the current and future AAMP cycles"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

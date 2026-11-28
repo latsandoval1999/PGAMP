@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.streamlit/secrets.toml
+# Real agency files, saved state and AI run logs stay on the computer, never in the repo.
+data/local/
+*.pdf
+*.docx
+!data/sample/*.md
