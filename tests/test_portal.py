@@ -136,3 +136,22 @@ def test_letters_and_timeline():
     rows, due = timeline.rows(sub)
     assert rows[0]["Status"].startswith("Done")
     assert store.workdays_between("2027-07-02", "2027-07-05") == 1  # Fri -> Mon
+
+
+def test_saved_review_run_matches_sample():
+    from portal import saved_runs
+    text = (ROOT / "data/sample/sample_aamp_infra.md").read_text()
+    run = saved_runs.find("review", saved_runs.text_fingerprint(text))
+    assert run is not None
+    res, metas = saved_runs.review_results(run, text)
+    assert len(res) == 109 and all(v["verified"] is not False for v in res.values())
+    with pytest.raises(ValueError):
+        saved_runs.review_results(run, text + " changed")
+
+
+def test_saved_draft_run_matches_sample():
+    from portal import saved_runs
+    df = nars.read(str(ROOT / "data/sample/nars_sample-infra.csv"), "x")
+    run = saved_runs.find("draft", saved_runs.nars_fingerprint(df))
+    drafts, metas = saved_runs.draft_results(run, df)
+    assert sorted(drafts) == list(range(1, 12))

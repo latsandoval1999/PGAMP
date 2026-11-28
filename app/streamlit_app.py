@@ -29,7 +29,7 @@ with st.sidebar:
     st.selectbox("Claude model", list(config.MODELS), format_func=config.MODELS.get, key="model")
     st.text_input("Claude API key (kept for this browser session only)", type="password", key="user_api_key",
                   help="Leave blank to use the key in the app's Streamlit secrets, if any.")
-    st.caption("AI on" if common.ai_on() else "AI off: every module runs in code-only mode")
+    st.caption("Live AI on (API key set)" if common.ai_on() else "No API key: modules run in code-only mode, and AI results come from saved Claude runs where available")
     st.divider()
     if st.button("Reset demo data", help="Restore the made-up demo review round"):
         store.reset()

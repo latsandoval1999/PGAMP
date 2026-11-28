@@ -22,7 +22,22 @@ A prototype by Louise Antonette T. Sandoval (DBM Systems and Productivity Improv
 | Safeguards | Reproducible; every figure from the data | Every number checked against the data; every quote checked against the AAMP; nothing saved until a person accepts it |
 | Cost | Free | Logged per run (time, tokens, USD) in *AI vs code log* |
 
-Test finding so far: on one real AAMP (kept off this repository), the code pre-screen scored every section higher than the TWG-AM reviewers did, by about 25 points on average, though it ranked the strongest and weakest sections similarly. Key-term coverage shows where to look, not quality, which is the gap the AI mode is meant to close. Compare the AI mode on the same AAMP with an API key.
+Test finding so far: on one real AAMP (kept off this repository), the code pre-screen scored every section higher than the TWG-AM reviewers did, by about 25 points on average, though it ranked the strongest and weakest sections similarly. Key-term coverage shows where to look, not quality, which is the gap the AI mode is meant to close. Compare the AI mode on the same AAMP using a saved run (below) or an API key.
+
+## AI without API credits: saved runs
+
+The AI mode does not need an API key. A Claude session under a Claude subscription can run the exact same prompts, and the code checks and stores the answers as *run files*:
+
+```bash
+python scripts/claude_batch.py prompt review AAMP.pdf 4 --agency "Agency"   # writes runs_tmp/review_<id>_s4.prompt.md
+# Claude reads the prompt and writes the JSON answer to answer.json
+python scripts/claude_batch.py save review AAMP.pdf 4 answer.json --agency "Agency"   # validates, then saves
+python scripts/claude_batch.py status review AAMP.pdf                       # which sections are done
+```
+
+The same commands with `draft NARS.csv` produce AI drafts. `save` refuses an answer that skips a requirement, flags quotes not found in the AAMP and numbers not found in the NARS data, and records `cost 0` because no API call was made. Run files for sample data go in `data/ai_runs/` (committed); files for real agencies go in `data/local/ai_runs/` with `--local` (git-ignored) and are uploaded in the app with **Upload Claude run file** on the Review or Drafting page. The app matches a run file to its AAMP or NARS file by a fingerprint of the content, so a run never attaches to the wrong document.
+
+Sample result: on the made-up Sample Infrastructure Agency AAMP, the saved AI review scores 19% overall against 37% for the code pre-screen.
 
 ## Run it on your computer
 
@@ -33,13 +48,14 @@ pytest -q                                               # offline checks, no key
 streamlit run app/streamlit_app.py                      # opens http://localhost:8501
 ```
 
-For the AI mode, paste a Claude API key in the sidebar (kept for that browser session only), or create `.streamlit/secrets.toml` from `.streamlit/secrets.toml.example`. Never commit a key.
+For live AI calls, paste a Claude API key in the sidebar (kept for that browser session only), or create `.streamlit/secrets.toml` from `.streamlit/secrets.toml.example`. Never commit a key. Without a key, the AI columns come from saved runs.
 
 ## Deploy on Streamlit Community Cloud
 
 1. Go to [share.streamlit.io](https://share.streamlit.io), sign in with GitHub, **Create app**.
 2. Repository `latsandoval1999/PGAMP`, branch `main`, main file `app/streamlit_app.py`.
-3. Under **Advanced settings → Secrets**, add `ANTHROPIC_API_KEY = "sk-ant-..."` if the AI mode should work for visitors without their own key.
+3. Leave **Advanced settings → Secrets** empty to use code-only mode plus saved AI runs. Add `ANTHROPIC_API_KEY = "sk-ant-..."` only if you buy API credits for live AI calls.
+4. Before uploading real agency files to the live app, set it to private: app **Settings → Sharing → Only specific people can view this app**. Uploaded files stay on the server until the app restarts and can be seen by anyone who can open the app.
 
 ## Real agency data
 

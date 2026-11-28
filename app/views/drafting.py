@@ -5,7 +5,7 @@ import pandas as pd
 import streamlit as st
 
 import common
-from portal import aamp_text, drafting, nars, review_code, rubric, store
+from portal import aamp_text, drafting, nars, review_code, rubric, saved_runs, store
 from portal.config import SAMPLE
 from portal.docs import markdown_to_docx
 
@@ -111,6 +111,27 @@ def render():
                         st.error(f"Section {n}.0: {e}")
                 prog.empty()
                 ss[_key(aid, "ai")], ss[_key(aid, "ai_meta")] = ai, metas
+                ss[_key(aid, "ai_src")] = "live Claude API run"
+        saved = saved_runs.find("draft", saved_runs.nars_fingerprint(df))
+        def _load_run(run):
+            d, m = saved_runs.draft_results(run, df)
+            ss[_key(aid, "ai")], ss[_key(aid, "ai_meta")] = d, m
+            ss[_key(aid, "ai_src")] = run.get("prepared_by", "") + f", {run.get('created', '')[:10]}"
+            if _key(aid, "code") not in ss:
+                ss[_key(aid, "code")], _ = drafting.draft_code(df, a["name"], period)
+                ss[_key(aid, "code_secs")] = 0.1
+        if saved and _key(aid, "ai") not in ss:
+            _load_run(saved)
+        with st.expander("Upload a Claude run file (AI drafts prepared under a Claude subscription)"):
+            rf = st.file_uploader("Run file (.json)", type=["json"], key=f"drun_{aid}")
+            if rf is not None and st.button("Load run file", key=f"dload_{aid}"):
+                try:
+                    _load_run(saved_runs.parse_upload(rf.getvalue()))
+                    st.success("Loaded.")
+                except Exception as e:
+                    st.error(str(e))
+        if ss.get(_key(aid, "ai_src")):
+            st.caption("AI drafts shown: " + ss[_key(aid, "ai_src")])
         code_md, ai = ss.get(_key(aid, "code"), {}), ss.get(_key(aid, "ai"), {})
         if code_md or ai:
             which = st.radio("Show", [x for x, v in (("Code-only draft", code_md), ("AI draft", ai)) if v], horizontal=True, key=f"show_{aid}")

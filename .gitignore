@@ -9,3 +9,4 @@ data/local/
 *.pdf
 *.docx
 !data/sample/*.md
+runs_tmp/

@@ -6,7 +6,7 @@ import pandas as pd
 import streamlit as st
 
 import common
-from portal import aamp_text, letters, review_ai, review_code, rubric, store, timeline
+from portal import aamp_text, letters, review_ai, review_code, rubric, saved_runs, store, timeline
 from portal.config import LOCAL, SAMPLE
 from views.charts import radar
 
@@ -147,6 +147,29 @@ def render():
                             st.error(f"Section {n}.0: {e}")
                     prog.empty()
                     st.session_state[f"pre_ai::{sid}"], st.session_state[f"pre_ai_meta::{sid}"] = res, metas
+                    st.session_state[f"pre_ai_src::{sid}"] = "live Claude API run"
+            # Claude runs prepared under the subscription (no API key)
+            def _load_run(run):
+                res, m = saved_runs.review_results(run, text)
+                st.session_state[f"pre_ai::{sid}"], st.session_state[f"pre_ai_meta::{sid}"] = res, m
+                st.session_state[f"pre_ai_src::{sid}"] = run.get("prepared_by", "") + f", {run.get('created', '')[:10]}"
+                if f"pre_code::{sid}" not in st.session_state:
+                    st.session_state[f"pre_code::{sid}"] = review_code.prescreen(secs)
+            saved = saved_runs.find("review", saved_runs.text_fingerprint(text))
+            if saved and f"pre_ai::{sid}" not in st.session_state:
+                _load_run(saved)
+            with st.expander("Upload a Claude run file (AI results prepared under a Claude subscription)"):
+                st.caption("For real agency AAMPs the run file is kept outside the public repository. Upload it here "
+                           "together with the same AAMP; it is used for this session only.")
+                rf = st.file_uploader("Run file (.json)", type=["json"], key=f"runfile_{sid}")
+                if rf is not None and st.button("Load run file", key=f"loadrun_{sid}"):
+                    try:
+                        _load_run(saved_runs.parse_upload(rf.getvalue()))
+                        st.success("Loaded.")
+                    except Exception as e:
+                        st.error(str(e))
+            if st.session_state.get(f"pre_ai_src::{sid}"):
+                st.caption("AI results shown: " + st.session_state[f"pre_ai_src::{sid}"])
             code_res = st.session_state.get(f"pre_code::{sid}", {})
             ai_res = st.session_state.get(f"pre_ai::{sid}", {})
             metas = st.session_state.get(f"pre_ai_meta::{sid}", {})

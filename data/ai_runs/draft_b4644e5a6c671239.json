@@ -1,0 +1,159 @@
+{
+ "kind": "draft",
+ "fingerprint": "b4644e5a6c671239",
+ "agency": "Sample Infrastructure Agency",
+ "source": "nars_sample-infra.csv",
+ "prepared_by": "Claude (run in a Claude session under the portal owner's subscription; no API key)",
+ "created": "2026-11-28T06:36:39+00:00",
+ "context": "NARS figures and template",
+ "sections": {
+  "1": {
+   "markdown": "## 1.0 Executive Summary\n\nThe Sample Infrastructure Agency (the Agency) presents this Agency Asset Management Plan (AAMP) in line with the Philippine Government Asset Management Policy (PGAMP) and the National Asset Management Plan (NAMP) 2022-2023. The plan follows the DBCC TWG-AM template, from the Agency's mandate and asset management (AM) practice to lifecycle, risk, financial and improvement planning.\n\n**Mandate and role.** [WG-AM TO SUPPLY: the Agency's mandate, its legal bases and its key levels of service (LoS).]\n\n**State of our assets.** This AAMP covers 100 critical and strategically important assets with a reported value of about PHP 49.5 billion: 40 roads, 25 bridges, 20 flood control structures and 15 buildings. Of these, 51 are in good condition, 29 in fair condition and 20 in poor condition. 18 assets have passed their estimated useful life and 9 more will reach it within three years. The average asset age is 20.4 years. [NARS template]\n\n**Levels of service.** [WG-AM TO SUPPLY: target LoS, current performance against them and the cost of closing the gap.]\n\n**AM practice and programs.** [WG-AM TO SUPPLY: key AM programs (maintenance, rehabilitation, replacement) and the outcomes each is meant to achieve.]\n\n**Resilience and risk.** Only 19 assets (19.0%) are insured, leaving about PHP 41.6 billion of reported value uninsured; these are candidates for the National Indemnity Insurance Program (NIIP). 55 assets have mitigation measures recorded. [NARS template] [WG-AM TO SUPPLY: main natural hazard and infrastructure risks and planned responses.]\n\n**Sustainability and finance.** [WG-AM TO SUPPLY: growth and demand strategies, and the financial forecast for the AAMP period.]\n\n**Improvement plan.** 21 assets have at least one missing minimum NARS field; completing these is an immediate improvement action. [NARS template] [WG-AM TO SUPPLY: Maturity Assessment Questionnaire (MAQ) results and the main improvement actions.]\n",
+   "sources_used": [
+    "NARS template"
+   ],
+   "information_needed": [
+    "Agency mandate, legal bases and key LoS",
+    "Target LoS and gaps",
+    "Key AM programs and outcomes",
+    "Main risks and responses",
+    "Financial forecast for the AAMP period",
+    "MAQ results and improvement actions"
+   ]
+  },
+  "2": {
+   "markdown": "## 2.0 Introduction\n\n### 2.1 The Sample Infrastructure Agency Asset Management Plan: Purpose, Key Partners and Stakeholders\n\nThis AAMP sets out how the Agency will manage its critical assets to deliver its services at agreed levels at the least lifecycle cost. It translates the PGAMP and the NAMP 2022-2023 into Agency actions and supports the Philippine Development Plan 2023-2028. [WG-AM TO SUPPLY: the Agency's medium- and long-term strategic plans and how the AAMP links to them.]\n\nOur key partners and stakeholders are:\n\n| Stakeholder | Role in relation to the AAMP |\n|---|---|\n| DBCC TWG-AM | Reviews the AAMP and consolidates it into the NAMP |\n| Bureau of the Treasury | Maintains the NARS, to which we submit asset data |\n| [WG-AM TO SUPPLY: users of our assets] | [WG-AM TO SUPPLY] |\n| [WG-AM TO SUPPLY: local government units and other partners] | [WG-AM TO SUPPLY] |\n\n[WG-AM TO SUPPLY: the outcomes each stakeholder group expects and how the Agency will deliver them.]\n\n### 2.2 The Organizational Set-up in AM and the Sample Infrastructure Agency Working Group on Asset Management (WG-AM)\n\n[WG-AM TO SUPPLY: the Agency's organizational set-up for AM, the issuance creating the WG-AM, and its chair and members.]\n\nThe WG-AM leads the preparation of this AAMP, coordinates asset data collection for the NARS, and monitors the improvement plan in Section 11.0. It coordinates with the DBCC TWG-AM through the AAMP submission and review process and the AM capacity-building activities of the TWG-AM. [WG-AM TO SUPPLY: specific roles and meeting arrangements.]\n\n### 2.3 AM Objectives, Measures, and Indicators\n\n| Objective | Indicator | Baseline [NARS template] | Target |\n|---|---|---|---|\n| Maintain assets in serviceable condition | Share of assets in poor condition | 20.0% | [WG-AM TO SUPPLY] |\n| Complete and reliable asset data | Share of minimum NARS fields complete | 96.0% | [WG-AM TO SUPPLY] |\n| Protect assets against loss | Share of assets insured | 19.0% | [WG-AM TO SUPPLY] |\n\n### 2.4 Our Successes, Issues, Opportunities, and Risks\n\nThe Agency has recorded its 100 critical assets in the NARS template. [NARS template] Issues include 20 assets in poor condition, 18 assets past their useful life, 21 assets with incomplete minimum data and low insurance coverage. [NARS template] [WG-AM TO SUPPLY: service delivery gaps, how they were identified, and key strategic risks.]\n",
+   "sources_used": [
+    "NARS template"
+   ],
+   "information_needed": [
+    "Links to Agency strategic plans",
+    "Stakeholder list and expected outcomes",
+    "WG-AM issuance, composition and roles",
+    "Targets for each indicator",
+    "Service delivery gaps and strategic risks"
+   ]
+  },
+  "3": {
+   "markdown": "## 3.0 Asset Management Practice\n\n### 3.1 The Philippine Government Asset Management Policy (PGAMP)\n\nThe PGAMP requires national government agencies to manage their assets over their whole lifecycle, to base decisions on reliable asset information, and to deliver services at agreed levels at the least cost to government. The Agency's AM practice applies these principles through this AAMP, its participation in the NARS, and the improvement plan in Section 11.0. [WG-AM TO SUPPLY: how specific Agency processes, such as programming and maintenance, align with the PGAMP and NAMP 2022-2023 strategies.]\n\n### 3.2 Asset Management Practice Overview\n\n[WG-AM TO SUPPLY: Agency policies, manuals and issuances that guide AM; the data sources used in AM decisions; and current capacity-building efforts.]\n\n### 3.3 Asset Management Systems\n\n[WG-AM TO SUPPLY: the Agency's asset management information system(s), the asset classes they cover, and how their outputs are used in planning and budgeting.]\n\n### 3.4 Implementation of the National Asset Registry System (NARS)\n\nThe Agency has recorded 100 assets in its NARS template, with all assets valued and 96.0% of minimum fields complete. 21 assets still have at least one missing minimum field. [NARS template] [WG-AM TO SUPPLY: offices responsible for NARS data, validation steps and the update schedule agreed with the BTr.]\n\n### 3.5 Building Capabilities and Capacity in Asset Management\n\n[WG-AM TO SUPPLY: AM roles and responsibilities, current competencies, competency gaps, and the planned capacity development activities with timelines.]\n",
+   "sources_used": [
+    "NARS template"
+   ],
+   "information_needed": [
+    "Agency AM policies and manuals",
+    "AM information systems",
+    "NARS roles and update schedule",
+    "AM roles, competencies and capacity plan"
+   ]
+  },
+  "4": {
+   "markdown": "## 4.0 State of Sample Infrastructure Agency Assets\n\n### 4.1 Assets Included in the AAMP\n\nThis AAMP covers 100 critical and strategically important assets with a reported value of PHP 49,535,233,302.29. Roads make up 40 assets, bridges 25, flood control structures 20 and buildings 15. The assets are spread across all regions in the inventory, with the largest numbers in Region V (14), CAR (12) and Region XI (11). [NARS template] The full list is in the NARS template attached as an annex.\n\n[WG-AM TO SUPPLY: the parameters used to select critical assets, such as traffic, connectivity, replacement cost or service criticality.]\n\n[WG-AM TO SUPPLY: the offices accountable for asset data entries and the validation steps applied.]\n\n[WG-AM TO SUPPLY: how the Agency's asset information system maps to the NARS data fields.]\n\n### 4.2 Managing Our Asset Data\n\n[WG-AM TO SUPPLY: the Agency policy or issuance on asset data collection, storage, management and sharing.]\n\n[WG-AM TO SUPPLY: asset data sources, such as condition surveys, property registers and as-built plans.]\n\n### 4.3 Our Asset Information\n\nMinimum fields in the NARS template are 96.0% complete, and all 100 assets have at least one valuation. 21 assets have at least one missing minimum field; these will be completed before the next NARS submission to the BTr. [NARS template]\n\n[WG-AM TO SUPPLY: technical standards applied to ensure the completeness, accuracy, consistency and reliability of asset data.]\n\n### 4.4 Asset Condition\n\n51 assets are in good condition, 29 are fair and 20 are poor (20.0%). The average age of the assets is 20.4 years. 18 assets have passed their estimated useful life and 9 more will reach it within three years. [NARS template]\n\n[WG-AM TO SUPPLY: usage data, such as traffic or occupancy.]\n\n[WG-AM TO SUPPLY: the process for prioritizing, maintaining and preserving assets.]\n\n\n**Tables computed from the NARS template:**\n\n| Asset type | Assets | Value (PHP) |\n|---|---|---|\n| Roads | 40 | 33,183,679,964.68 |\n| Bridges | 25 | 8,486,152,951.37 |\n| Flood control structures | 20 | 7,064,401,762.98 |\n| Buildings | 15 | 800,998,623.26 |\n\n| Region | Assets | Value (PHP) |\n|---|---|---|\n| Region V | 14 | 6,956,631,666.57 |\n| CAR | 12 | 2,220,386,452.89 |\n| Region XI | 11 | 8,679,238,437.13 |\n| Region VII | 10 | 1,826,865,676.16 |\n| NCR | 8 | 4,335,722,051.78 |\n| Region VIII | 7 | 3,117,980,271.86 |\n| Region II | 5 | 2,071,627,060.54 |\n| BARMM | 5 | 4,498,519,051.55 |\n| Region I | 5 | 2,255,345,715.37 |\n| Region IV-A | 5 | 3,375,532,618.27 |\n| Region VI | 5 | 514,820,690.97 |\n| Region X | 5 | 3,878,201,165.80 |\n| Region III | 4 | 1,142,946,287.45 |\n\n| Annex D item | Requirement | Assets complete | Assets | Complete (%) |\n|---|---|---|---|---|\n| 5.2.6.3.1 | General information: asset name, type and description | 100 | 100 | 100.00 |\n| 5.2.6.3.2 | Location: at least the region | 96 | 100 | 96.00 |\n| 5.2.6.3.3 | Legal and ownership: owner identified | 90 | 100 | 90.00 |\n| 5.2.6.3.4 | Financial: at least one form of valuation | 100 | 100 | 100.00 |\n| 5.2.6.3.5 | Insurance: whether insured or not | 100 | 100 | 100.00 |\n| 5.2.6.3.6 | Technical: asset condition and structural condition | 90 | 100 | 90.00 |\n\n| Asset condition (Good/Fair/Poor) | Assets | Value (PHP) |\n|---|---|---|\n| Good | 51 | 27,034,822,413.77 |\n| Fair | 29 | 14,252,072,959.33 |\n| Poor | 20 | 8,248,337,929.19 |",
+   "sources_used": [
+    "NARS template"
+   ],
+   "information_needed": [
+    "Critical asset selection parameters",
+    "Data accountability and validation",
+    "AMIS to NARS mapping",
+    "Data management policy and sources",
+    "Data standards",
+    "Usage data",
+    "Prioritization process"
+   ]
+  },
+  "5": {
+   "markdown": "## 5.0 Levels of Service\n\n### 5.1 Levels of Service Drivers\n\n[WG-AM TO SUPPLY: stakeholder expectations and feedback, for example from user surveys or complaints.]\n\n[WG-AM TO SUPPLY: laws, policies and standards that set the Agency's service and performance requirements.]\n\nThe Agency's levels of service (LoS) should support its strategic objectives, the PGAMP and the Philippine Development Plan 2023-2028. [WG-AM TO SUPPLY: how each LoS aligns with these.]\n\n### 5.2 Levels of Service Overview\n\n| Service area | LoS measure | Current performance | Standard / target |\n|---|---|---|---|\n| Asset condition | Share of assets in good or fair condition | 80.0% [NARS template] | [WG-AM TO SUPPLY] |\n| Asset protection | Share of assets insured | 19.0% [NARS template] | [WG-AM TO SUPPLY] |\n| [WG-AM TO SUPPLY: e.g. passability, travel time] | [WG-AM TO SUPPLY] | [WG-AM TO SUPPLY] | [WG-AM TO SUPPLY] |\n\nWith 20 assets in poor condition and 18 past their useful life, the main gap is in asset condition. [NARS template] [WG-AM TO SUPPLY: other gaps and challenges, options to address them, and opportunities to set target LoS.]\n\n[WG-AM TO SUPPLY: short-, medium- and long-term LoS targets with performance indicators.]\n",
+   "sources_used": [
+    "NARS template"
+   ],
+   "information_needed": [
+    "Stakeholder expectations",
+    "Legal and policy requirements",
+    "LoS alignment",
+    "LoS standards and targets",
+    "Gaps, options and opportunities"
+   ]
+  },
+  "6": {
+   "markdown": "## 6.0 Lifecycle Management Planning\n\n### 6.1 Lifecycle Management Systems\n\n[WG-AM TO SUPPLY: policies and practices on asset utilization.]\n\n[WG-AM TO SUPPLY: the decision process for acquiring, replacing and decommissioning assets, including criteria and approvals.]\n\n### 6.2 Our Maintenance Plan\n\n[WG-AM TO SUPPLY: the maintenance and operations plan with cost forecasts for the AAMP period, and the cost of keeping assets at the agreed service condition.]\n\n### 6.3 Operating and Maintenance Practices\n\n[WG-AM TO SUPPLY: the maintenance program, such as routine, preventive and periodic maintenance, and how it is delivered.]\n\n### 6.4 Our Asset Rehabilitation and Replacement Plan\n\nThe average age of the Agency's critical assets is 20.4 years. 18 assets have passed their estimated useful life and 9 more will reach it within three years; these are the first candidates for rehabilitation or replacement. 20 assets are in poor condition. [NARS template] The table below lists the assets closest to the end of their useful life.\n\n[WG-AM TO SUPPLY: separate cost estimates for replacement, rehabilitation and upgrades, and the schedule of works.]\n\n### 6.5 Our New Asset Requirements\n\n[WG-AM TO SUPPLY: how new asset needs are identified and approved, considering demand and lifecycle costs.]\n\n### 6.6 Our Disposal Plan\n\n[WG-AM TO SUPPLY: disposal criteria and process, and the assets planned for decommissioning or disposal.]\n\n\n**Tables computed from the NARS template:**\n\n| Asset | Type | Years used | Useful life | Remaining (years) | Value (PHP) |\n|---|---|---|---|---|---|\n| Bridge Region X 004 | Bridges | 33 | 25 | -8 | 79,737,623.13 |\n| Road NCR 032 | Roads | 47 | 40 | -7 | 197,352,113.62 |\n| Road Region I 037 | Roads | 47 | 40 | -7 | 125,978,128.10 |\n| Flood control structure Region X 010 | Flood control structures | 36 | 30 | -6 | 60,382,635.59 |\n| Building Region VI 010 | Buildings | 35 | 30 | -5 | 138,858,390.65 |\n| Road Region VI 035 | Roads | 30 | 25 | -5 | 128,474,073.60 |\n| Bridge Region I 009 | Bridges | 29 | 25 | -4 | 521,373,650.26 |\n| Bridge NCR 013 | Bridges | 54 | 50 | -4 | 324,462,330.99 |\n| Building Region VIII 003 | Buildings | 24 | 20 | -4 | 8,691,401.62 |\n| Bridge CAR 001 | Bridges | 52 | 50 | -2 | 60,637,204.66 |",
+   "sources_used": [
+    "NARS template"
+   ],
+   "information_needed": [
+    "Utilization policy",
+    "Acquisition and decommissioning decision process",
+    "Maintenance plan and cost forecasts",
+    "Maintenance program",
+    "Rehabilitation, replacement and upgrade cost estimates",
+    "New asset process",
+    "Disposal plan"
+   ]
+  },
+  "7": {
+   "markdown": "## 7.0 Sustainable Planning\n\n### 7.1 Our Growth and Demand Factors and Implications\n\n[WG-AM TO SUPPLY: key demand drivers for the Agency's services, with population and demographic statistics and projections from official sources such as the PSA.]\n\n### 7.2 Predicting Demand for Services\n\n[WG-AM TO SUPPLY: development trends and specific demand issues by region. The Agency's assets are concentrated in Region V, CAR and Region XI [NARS template], so demand in these regions should be discussed.]\n\n[WG-AM TO SUPPLY: how urbanization, the pandemic and climate change affect demand.]\n\n### 7.3 Managing and Responding to Demand\n\n[WG-AM TO SUPPLY: key capital initiatives that address growth, and services or assets that will be managed differently as demand changes.]\n\n### 7.4 Sustainability in Service Planning and Delivery\n\n[WG-AM TO SUPPLY: sustainable practices in service delivery and infrastructure, opportunities and challenges, and measurable sustainability goals.]\n\n### 7.5 Economic Sustainability: Projects and Assets\n\n[WG-AM TO SUPPLY: how the economic sustainability of projects is assessed, such as lifecycle cost analysis, and the funding required for sustainability-aligned projects.]\n",
+   "sources_used": [
+    "NARS template"
+   ],
+   "information_needed": [
+    "Demand drivers and demographic projections",
+    "Regional demand issues",
+    "Climate change and urbanization effects",
+    "Capital initiatives",
+    "Sustainability practices and goals",
+    "Economic sustainability and funding"
+   ]
+  },
+  "8": {
+   "markdown": "## 8.0 Natural Hazard Resilience Planning\n\n### 8.1 Summary of Hazard Exposure\n\nThe Agency's critical assets are located across the regions listed in Section 4.0, including CAR and Region V, which have the largest numbers of assets. [NARS template] [WG-AM TO SUPPLY: hazards affecting these locations, asset vulnerabilities, past events with damage and lessons learned, likely damage, and impacts on users.]\n\n### 8.2 Current Agency Resilience Improvement Programs\n\n55 of the 100 assets have mitigation measures recorded in the NARS template. [NARS template] [WG-AM TO SUPPLY: the objectives and needs of resilience programs, and the trade-offs with maintenance, LoS and demand programs.]\n\n### 8.3 Process Description: Natural Hazard Risk Assessment\n\n[WG-AM TO SUPPLY: the hazard assessment method, the natural hazard criticality framework, the process for identifying top risks, the Agency's roles in disaster response and recovery, the emergency response protocol by office level, and the process for damage repair and reconstruction.]\n\n### 8.4 Natural Hazard Risk Assessment Outcomes\n\nOnly 19 of the 100 assets (19.0%) are insured, leaving PHP 41,562,722,899.95 in reported value uninsured. [NARS template] The Agency will assess enrolment of uninsured critical assets in the National Indemnity Insurance Program (NIIP) administered through the BTr and GSIS.\n\n[WG-AM TO SUPPLY: the top risks, options considered and investments recommended for priority.]\n",
+   "sources_used": [
+    "NARS template"
+   ],
+   "information_needed": [
+    "Hazard exposure and vulnerabilities",
+    "Past events and lessons",
+    "Hazard assessment and criticality framework",
+    "Emergency response and recovery roles",
+    "Resilience program objectives and trade-offs",
+    "Top risks and priority investments"
+   ]
+  },
+  "9": {
+   "markdown": "## 9.0 Infrastructure Risk Management Planning\n\n### 9.1 Risk Management Context\n\nInfrastructure risks to the Agency's assets include deterioration and failure of ageing assets. 18 assets have passed their estimated useful life and 20 are in poor condition. [NARS template] [WG-AM TO SUPPLY: risks faced by users of the Agency's infrastructure, and the likely damage and impacts on users.]\n\n### 9.2 Risk Assessment Process and Outcome\n\nThe Agency will maintain a risk register covering management, planning, delivery and physical risks:\n\n| Risk | Category | Likelihood | Consequence | Owner | Treatment |\n|---|---|---|---|---|---|\n| Failure of assets past their useful life | Physical | [WG-AM TO SUPPLY] | [WG-AM TO SUPPLY] | [WG-AM TO SUPPLY] | Prioritize for rehabilitation (Section 6.4) |\n| Incomplete asset data | Management | [WG-AM TO SUPPLY] | [WG-AM TO SUPPLY] | [WG-AM TO SUPPLY] | Complete missing NARS fields |\n| Uninsured asset loss | Delivery | [WG-AM TO SUPPLY] | [WG-AM TO SUPPLY] | [WG-AM TO SUPPLY] | Assess NIIP enrolment |\n\n[WG-AM TO SUPPLY: the process for identifying top risks, roles and responsibilities, and the options and priority investments.]\n\n### 9.3 Addressing Risk Challenges\n\n[WG-AM TO SUPPLY: strategies already in place to manage infrastructure risk.] Insurance under the NIIP covers 19 of the 100 assets. [NARS template] Wider coverage would reduce the financial impact of infrastructure failure on the Agency's budget.\n",
+   "sources_used": [
+    "NARS template"
+   ],
+   "information_needed": [
+    "User risks and impacts",
+    "Risk register ratings and owners",
+    "Risk identification process",
+    "Existing risk strategies"
+   ]
+  },
+  "10": {
+   "markdown": "## 10.0 Financial Planning\n\n### 10.1 Financial Summary Review\n\n[WG-AM TO SUPPLY: the Agency's financial policies on asset accounting, valuation and budgeting, and the financial data supporting the AAMP.]\n\n### 10.2 Cost and Funding of Our Assets\n\nThe Agency's critical assets have a reported value of PHP 49,535,233,302.29, of which roads account for PHP 33,183,679,964.68. [NARS template] [WG-AM TO SUPPLY: detailed budget for maintenance, insurance premiums, capital works and disposal.]\n\n### 10.3 Disaster Risk Finance\n\nUninsured assets carry PHP 41,562,722,899.95 in reported value. [NARS template] [WG-AM TO SUPPLY: the Agency's disaster risk financing approach, such as the Quick Response Fund, NDRRM Fund and NIIP.]\n\n### 10.4 Operations and Maintenance Investment\n\n[WG-AM TO SUPPLY: cost estimates and funding strategy for maintenance, replacement and disposal programs.]\n\n### 10.5 Capital Investment\n\n[WG-AM TO SUPPLY: cost estimates and funding strategy for new capital investments needed to meet LoS targets.]\n\n### 10.6 Financial Statements and Projections\n\n[WG-AM TO SUPPLY: forecast expenditure for the AAMP period and the expected performance it buys.]\n\n### 10.7 Financial Methodology and Assumptions\n\n[WG-AM TO SUPPLY: forecasting methodology and key assumptions, such as price escalation and unit costs.] Asset values in this AAMP use one valuation per asset, in the order replacement, appraised, market, net book value, acquisition cost and assessed value. [NARS template]\n\n\n**Tables computed from the NARS template:**\n\n| Asset type | Assets | Value (PHP) |\n|---|---|---|\n| Roads | 40 | 33,183,679,964.68 |\n| Bridges | 25 | 8,486,152,951.37 |\n| Flood control structures | 20 | 7,064,401,762.98 |\n| Buildings | 15 | 800,998,623.26 |",
+   "sources_used": [
+    "NARS template"
+   ],
+   "information_needed": [
+    "Financial policies",
+    "Detailed budget",
+    "Disaster risk financing approach",
+    "O&M and capital cost estimates",
+    "Expenditure forecasts",
+    "Forecasting assumptions"
+   ]
+  },
+  "11": {
+   "markdown": "## 11.0 Performance Planning and Continual Improvement\n\n### 11.1 The Purpose of Improvement Planning\n\nImprovement planning moves the Agency's AM practice toward higher maturity over successive AAMP cycles. [WG-AM TO SUPPLY: a summary of current AM practice and the improvements targeted in this cycle.]\n\n### 11.2 Our Improvement Actions\n\n[WG-AM TO SUPPLY: Maturity Assessment Questionnaire (MAQ) results by area, and how they link to improvement actions.]\n\nThe WG-AM identifies improvement items from the MAQ, the TWG-AM review of the AAMP and internal monitoring, and records them in an improvement register. Initial items from the asset data are:\n\n| Improvement action | Basis [NARS template] | Lead office | Timeline |\n|---|---|---|---|\n| Complete missing minimum NARS fields | 21 assets with gaps | [WG-AM TO SUPPLY] | [WG-AM TO SUPPLY] |\n| Plan rehabilitation or replacement of assets past useful life | 18 assets | [WG-AM TO SUPPLY] | [WG-AM TO SUPPLY] |\n| Assess NIIP enrolment of uninsured assets | 81 assets uninsured | [WG-AM TO SUPPLY] | [WG-AM TO SUPPLY] |\n\n### 11.3 Prioritizing Proposed Actions and Timetable\n\n[WG-AM TO SUPPLY: how MAQ results are used to prioritize actions for the current and future AAMP cycles, and the timetable.]\n",
+   "sources_used": [
+    "NARS template"
+   ],
+   "information_needed": [
+    "Current AM practice summary",
+    "MAQ results",
+    "Lead offices and timelines",
+    "Prioritization and timetable"
+   ]
+  }
+ }
+}

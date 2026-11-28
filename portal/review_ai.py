@@ -71,17 +71,23 @@ def prescreen_section(aamp_text, agency, section_number, model=None, client=None
     content = [doc_block(body, agency), {"type": "text", "text": section_request(sec)}]
     parsed, meta = llm.parse(f"review_s{section_number}", system_prompt(), content, SectionSuggestion,
                              model=model, client=client, max_tokens=16000)
+    out, missing = check(section_number, [r.model_dump() for r in parsed.requirements], aamp_text)
+    return out, parsed.overall_observation, missing, meta
+
+
+def check(section_number, suggestions, aamp_text, mode="ai"):
+    """Validate suggestions (dicts with requirement_id, score, evidence_quote, finding, recommendation)
+    for one section: drop unknown ids, clamp scores, verify every quote against the AAMP text."""
+    sec = rubric.section(section_number)
     text_norm = normalize(aamp_text)
     valid_ids = {r["id"] for c in sec["criteria"] for r in c["requirements"]}
     out = {}
-    for s in parsed.requirements:
-        rid = s.requirement_id.strip()
+    for s in suggestions:
+        rid = str(s.get("requirement_id", "")).strip()
         if rid not in valid_ids:
             continue
-        verified = bool(s.evidence_quote.strip()) and quote_found(s.evidence_quote, text_norm)
-        score = max(0, min(5, int(s.score)))
-        out[rid] = {"score": score, "finding": s.finding, "recommendation": s.recommendation,
-                    "evidence": s.evidence_quote, "verified": verified if s.evidence_quote.strip() else None,
-                    "mode": "ai"}
-    missing = sorted(valid_ids - set(out))
-    return out, parsed.overall_observation, missing, meta
+        quote = (s.get("evidence_quote") or "").strip()
+        verified = quote_found(quote, text_norm) if quote else None
+        out[rid] = {"score": max(0, min(5, int(s.get("score", 0)))), "finding": s.get("finding", ""),
+                    "recommendation": s.get("recommendation", ""), "evidence": quote, "verified": verified, "mode": mode}
+    return out, sorted(valid_ids - set(out))

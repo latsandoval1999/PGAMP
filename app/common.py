@@ -68,8 +68,8 @@ def mode_picker(key, label="Mode"):
     """Code-only / AI selector. AI is disabled without a key."""
     opts = ["Code only", "AI (Claude)", "Both, to compare"]
     if not ai_on():
-        st.info("AI mode is off because no Claude API key is set. Paste one in the sidebar, or add "
-                "ANTHROPIC_API_KEY to the app's Streamlit secrets. Code-only mode works without a key.")
+        st.caption("Live AI is off (no Claude API key), so this runs in code-only mode. AI results prepared in a Claude "
+                   "session under the owner's subscription are loaded below when available, or can be uploaded as a run file.")
         return "Code only"
     return st.segmented_control(label, opts, default="Both, to compare", key=key) or "Code only"
 

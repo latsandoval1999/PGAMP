@@ -1,0 +1,829 @@
+{
+ "kind": "review",
+ "fingerprint": "0d021a5d4e332dba",
+ "agency": "Sample Infrastructure Agency",
+ "source": "sample_aamp_infra.md",
+ "prepared_by": "Claude (run in a Claude session under the portal owner's subscription; no API key)",
+ "created": "2026-11-28T06:34:52+00:00",
+ "context": "section only",
+ "sections": {
+  "1": {
+   "requirements": [
+    {
+     "requirement_id": "1.1.a",
+     "score": 2,
+     "evidence_quote": "The plan sets out maintenance and rehabilitation programs, and the Agency will improve its asset data in the next AAMP cycle.",
+     "finding": "The summary mentions a few aspects of the plan in two paragraphs but does not follow the flow of the AAMP sections.",
+     "recommendation": "Restructure the summary to follow Sections 2.0 to 11.0 and state the key message of each."
+    },
+    {
+     "requirement_id": "1.2.a",
+     "score": 2,
+     "evidence_quote": "The Sample Infrastructure Agency (the Agency) is mandated to plan, construct and maintain national roads, bridges and flood control structures.",
+     "finding": "The mandate is stated, but its relation to asset management and the key levels of service is not narrated.",
+     "recommendation": "Explain how the mandate translates into asset management responsibilities and the key levels of service."
+    },
+    {
+     "requirement_id": "1.2.b",
+     "score": 1,
+     "evidence_quote": "The Agency formulated this plan following the Philippine Government Asset Management Policy (PGAMP) under DOF-DBM-NEDA Joint Memorandum Circular No. 2020-1",
+     "finding": "Only the PGAMP issuance is cited; the legal basis of the Agency's own mandate is not documented.",
+     "recommendation": "Cite the law or charter that establishes the Agency's mandate over its assets."
+    },
+    {
+     "requirement_id": "1.3.a",
+     "score": 2,
+     "evidence_quote": "Twenty percent of the assets are in poor condition, mostly older bridges and flood control structures in Region V and CAR.",
+     "finding": "The state of the assets is summarized, but expected levels of service and demand are not.",
+     "recommendation": "Add the expected levels of service and the demand outlook alongside the condition summary."
+    },
+    {
+     "requirement_id": "1.3.b",
+     "score": 1,
+     "evidence_quote": "The Agency's priority is to preserve existing roads and bridges at their target levels of service before building new assets.",
+     "finding": "A priority is stated without targets or financial implications.",
+     "recommendation": "State how the target levels of service will be met and the cost of doing so."
+    },
+    {
+     "requirement_id": "1.4.a",
+     "score": 1,
+     "evidence_quote": "The plan sets out maintenance and rehabilitation programs",
+     "finding": "Programs are mentioned without describing them or their intended outcomes.",
+     "recommendation": "Name the key AM programs and the outcome each is expected to achieve."
+    },
+    {
+     "requirement_id": "1.5.a",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The summary does not cover strategic issues, natural hazards or infrastructure risks.",
+     "recommendation": "Summarize the main risks from Sections 6.0 to 9.0 and the planned responses."
+    },
+    {
+     "requirement_id": "1.6.a",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "No growth or demand strategies are summarized.",
+     "recommendation": "Summarize the strategies that address growth and demand."
+    },
+    {
+     "requirement_id": "1.6.b",
+     "score": 1,
+     "evidence_quote": "with a combined reported value of about PHP 49.5 billion",
+     "finding": "Only the asset value is given; no financial forecasts or cost implications are presented.",
+     "recommendation": "Summarize the financial forecasts and funding requirements from Section 10.0."
+    },
+    {
+     "requirement_id": "1.7.a",
+     "score": 1,
+     "evidence_quote": "the Agency will improve its asset data in the next AAMP cycle",
+     "finding": "One improvement area is mentioned without specific tasks.",
+     "recommendation": "List the key tasks to improve AM planning capability."
+    },
+    {
+     "requirement_id": "1.7.b",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The continual improvement plan is not summarized.",
+     "recommendation": "Summarize the improvement plan in Section 11.0."
+    }
+   ],
+   "overall_observation": "The Executive Summary is brief and touches on the mandate, asset condition and insurance, but it does not summarize the levels of service, financial forecasts, risks or the improvement plan. It reads as an introduction rather than a summary of the key aspects of the AAMP. The Agency is advised to revise it after the main sections are completed so that it reflects each of them."
+  },
+  "2": {
+   "requirements": [
+    {
+     "requirement_id": "2.1.a",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The section does not document linkages between the PGAMP, NAMP, AAMP and medium- and long-term plans such as the PDP.",
+     "recommendation": "Discuss how the AAMP aligns with the PGAMP, NAMP and the Agency's strategic and development plans."
+    },
+    {
+     "requirement_id": "2.1.b",
+     "score": 2,
+     "evidence_quote": "Its stakeholders are the motoring public, local government units, the DBCC TWG-AM, and contractors.",
+     "finding": "Stakeholders are listed without their roles in understanding and benefiting from the AAMP.",
+     "recommendation": "Describe each stakeholder group's role and interest in the AAMP."
+    },
+    {
+     "requirement_id": "2.1.c",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "Desired stakeholder outcomes and how they will be delivered are not discussed.",
+     "recommendation": "State the outcomes each stakeholder group expects and how the Agency will deliver them."
+    },
+    {
+     "requirement_id": "2.2.a",
+     "score": 2,
+     "evidence_quote": "The Agency created its WG-AM through a Department Order in 2026.",
+     "finding": "The creation of the WG-AM is noted, but the wider organizational set-up for AM is not described.",
+     "recommendation": "Present the organizational structure for AM, preferably with a chart."
+    },
+    {
+     "requirement_id": "2.2.b",
+     "score": 3,
+     "evidence_quote": "The WG-AM is chaired by the Director of the Planning Service and includes the Finance Service, the Maintenance Bureau, the Property Division and the DRRM Office.",
+     "finding": "The composition is given by office.",
+     "recommendation": "Attach the Department Order and indicate the positions of members."
+    },
+    {
+     "requirement_id": "2.2.c",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The roles of the WG-AM in developing AM maturity are not laid down.",
+     "recommendation": "Describe the WG-AM's functions in developing AM practices, processes and systems."
+    },
+    {
+     "requirement_id": "2.2.d",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "Coordination with the DBCC TWG-AM is not discussed.",
+     "recommendation": "Describe how the WG-AM coordinates with the DBCC TWG-AM."
+    },
+    {
+     "requirement_id": "2.3.a",
+     "score": 1,
+     "evidence_quote": "The Agency's AM objective is to keep national roads in good or fair condition.",
+     "finding": "A single objective is stated without intended outcomes, and it covers only roads.",
+     "recommendation": "Present the strategic goals and objectives for all asset classes and their intended outcomes."
+    },
+    {
+     "requirement_id": "2.3.b",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "No asset information or performance measures are documented.",
+     "recommendation": "Identify the indicators and data used to measure performance against each objective."
+    },
+    {
+     "requirement_id": "2.4.a",
+     "score": 1,
+     "evidence_quote": "The Agency completed its first NARS submission to the BTr in 2026.",
+     "finding": "One success and one issue are reported without approaches to resolve the issue.",
+     "recommendation": "Report asset performance successes and issues and propose mitigation measures."
+    },
+    {
+     "requirement_id": "2.4.b",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "Gaps in service delivery and how they were determined are not identified.",
+     "recommendation": "Identify service delivery gaps and the evidence used to determine them."
+    },
+    {
+     "requirement_id": "2.4.c",
+     "score": 1,
+     "evidence_quote": "Its main issue is incomplete condition data for flood control structures.",
+     "finding": "Only a data issue is mentioned; strategic risks are not listed.",
+     "recommendation": "List the key strategic risks to the Agency's service provision."
+    }
+   ],
+   "overall_observation": "Section 2.0 identifies stakeholders and the WG-AM composition but treats most requirements in one or two sentences. Linkages with the PGAMP, NAMP and development plans, the WG-AM's roles and its coordination with the DBCC TWG-AM, and the basis for identified gaps are not discussed. AM objectives lack measures and indicators."
+  },
+  "3": {
+   "requirements": [
+    {
+     "requirement_id": "3.1.a",
+     "score": 3,
+     "evidence_quote": "The PGAMP requires covered agencies to manage assets across their lifecycle, use asset information in decisions, and get the most value for taxpayers.",
+     "finding": "The PGAMP and its principles are discussed briefly.",
+     "recommendation": "Expand on each principle and how it applies to the Agency."
+    },
+    {
+     "requirement_id": "3.1.b",
+     "score": 2,
+     "evidence_quote": "The Agency aligns its practice with the PGAMP principles of lifecycle management, evidence-based decisions, transparency and accountability, and with the NAMP 2022-2023 strategies",
+     "finding": "Alignment is asserted but not shown for specific Agency processes.",
+     "recommendation": "Map current Agency AM processes to specific PGAMP policies and NAMP strategies."
+    },
+    {
+     "requirement_id": "3.2.a",
+     "score": 3,
+     "evidence_quote": "The Agency's AM practice is guided by its maintenance manual, its multi-year infrastructure program, and its asset inventory.",
+     "finding": "Policies, data sources and capacity building are each mentioned.",
+     "recommendation": "Describe how each component guides AM decisions and cite the relevant issuances."
+    },
+    {
+     "requirement_id": "3.3.a",
+     "score": 3,
+     "evidence_quote": "The Agency uses a Road and Bridge Information System to record inventory and condition, and to rank maintenance needs.",
+     "finding": "The AMS and its link to the road condition objective are documented.",
+     "recommendation": "Explain how the system covers flood control structures and buildings, and how outputs feed budget decisions."
+    },
+    {
+     "requirement_id": "3.4.a",
+     "score": 3,
+     "evidence_quote": "submitted its first dataset of 100 assets in 2026. Ninety-six percent of the minimum fields are complete.",
+     "finding": "Participation in the NARS is described with completeness data.",
+     "recommendation": "Describe the roles, data validation process and timeline for NARS updates."
+    },
+    {
+     "requirement_id": "3.5.a",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "AM responsibilities, roles and competencies are not outlined.",
+     "recommendation": "Outline AM roles and responsibilities and the competencies they require."
+    },
+    {
+     "requirement_id": "3.5.b",
+     "score": 2,
+     "evidence_quote": "The Agency will develop a competency framework for asset managers.",
+     "finding": "A planned framework and one orientation are mentioned without a strategy or timeline.",
+     "recommendation": "Present a capacity development plan with activities, targets and timelines."
+    }
+   ],
+   "overall_observation": "Section 3.0 gives a reasonable overview of the PGAMP alignment, AM practice components, the information system and NARS participation. The capability section is thin and does not define roles, responsibilities or competencies. More detail on how the AMS supports decisions would strengthen the section."
+  },
+  "4": {
+   "requirements": [
+    {
+     "requirement_id": "4.1.a",
+     "score": 3,
+     "evidence_quote": "The AAMP covers 100 assets: 40 roads, 25 bridges, 20 flood control structures and 15 buildings.",
+     "finding": "Assets are summarized by type, but a list is not provided in the section.",
+     "recommendation": "Attach the list of critical assets with their NARS identifiers."
+    },
+    {
+     "requirement_id": "4.1.b",
+     "score": 3,
+     "evidence_quote": "Critical assets were selected using criteria on traffic volume, network connectivity and replacement cost.",
+     "finding": "Selection parameters are named.",
+     "recommendation": "Explain how the criteria were weighted and applied."
+    },
+    {
+     "requirement_id": "4.1.c",
+     "score": 3,
+     "evidence_quote": "The Property Division validates entries each quarter against the property register.",
+     "finding": "A validation measure is described.",
+     "recommendation": "Specify accountable officers and the validation procedure."
+    },
+    {
+     "requirement_id": "4.1.d",
+     "score": 3,
+     "evidence_quote": "The Road and Bridge Information System fields are mapped to the NARS template.",
+     "finding": "The link between the AMIS and the NARS is stated.",
+     "recommendation": "Describe the field mapping and how other asset classes are covered."
+    },
+    {
+     "requirement_id": "4.2.a",
+     "score": 2,
+     "evidence_quote": "Asset data are collected by district offices, consolidated by the Planning Service, and shared with the BTr through the NARS template.",
+     "finding": "The data flow is described, but no policy or procedure on warehousing and management is provided.",
+     "recommendation": "Cite the policy or issuance on asset data management, including storage and access."
+    },
+    {
+     "requirement_id": "4.2.b",
+     "score": 3,
+     "evidence_quote": "Sources are condition surveys, as-built plans, and the property register.",
+     "finding": "Data sources are identified.",
+     "recommendation": "Indicate the frequency and reliability of each source."
+    },
+    {
+     "requirement_id": "4.3.a",
+     "score": 3,
+     "evidence_quote": "The NARS template is 96 percent complete on minimum fields. Region is missing for 4 assets and structural condition for 10 assets.",
+     "finding": "Minimum information is mostly provided, and gaps are disclosed.",
+     "recommendation": "Complete the missing fields and state the timeline."
+    },
+    {
+     "requirement_id": "4.3.b",
+     "score": 2,
+     "evidence_quote": "The Agency follows its survey manual for data standards.",
+     "finding": "A manual is cited without describing the standards for accuracy, consistency and reliability.",
+     "recommendation": "Describe the technical standards and quality checks applied to asset data."
+    },
+    {
+     "requirement_id": "4.4.a",
+     "score": 3,
+     "evidence_quote": "51 assets are in good condition, 29 fair and 20 poor.",
+     "finding": "Condition data are provided; usage data are not.",
+     "recommendation": "Add usage data such as traffic counts or utilization rates."
+    },
+    {
+     "requirement_id": "4.4.b",
+     "score": 2,
+     "evidence_quote": "Assets are prioritized for maintenance by condition, traffic and criticality.",
+     "finding": "Prioritization factors are listed but the process is not defined.",
+     "recommendation": "Define the prioritization method and how results inform programming."
+    }
+   ],
+   "overall_observation": "Section 4.0 is among the stronger sections, with asset counts, selection criteria, data validation, data gaps and condition data. The data policy and technical standards need more detail, and the list of critical assets should be attached."
+  },
+  "5": {
+   "requirements": [
+    {
+     "requirement_id": "5.1.a",
+     "score": 1,
+     "evidence_quote": "Road users expect safe and passable roads all year.",
+     "finding": "One general expectation is stated without stakeholder feedback.",
+     "recommendation": "Present stakeholder expectations and feedback, such as from surveys or complaints."
+    },
+    {
+     "requirement_id": "5.1.b",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "No legislation or compliance requirements are recorded.",
+     "recommendation": "List the laws, policies and standards that set service requirements."
+    },
+    {
+     "requirement_id": "5.1.c",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "Alignment of levels of service with strategic objectives and national plans is not defined.",
+     "recommendation": "Show how each level of service supports the Agency's objectives and the PDP."
+    },
+    {
+     "requirement_id": "5.2.a",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "Current service delivery is not compared with standards.",
+     "recommendation": "Compare current performance with the Agency's service standards."
+    },
+    {
+     "requirement_id": "5.2.b",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "Opportunities for developing target levels of service are not presented.",
+     "recommendation": "Identify opportunities to develop or refine target levels of service."
+    },
+    {
+     "requirement_id": "5.2.c",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "Gaps and challenges in service delivery are not presented.",
+     "recommendation": "Identify service gaps and options to address them."
+    },
+    {
+     "requirement_id": "5.2.d",
+     "score": 1,
+     "evidence_quote": "The Agency targets 95 percent of national roads in good or fair condition.",
+     "finding": "One target is given without a timeframe or indicators for other assets.",
+     "recommendation": "Set short-, medium- and long-term targets with indicators for each asset class."
+    }
+   ],
+   "overall_observation": "Section 5.0 is very brief. It gives one stakeholder expectation and one target without legislation, alignment, current performance, gaps or short- to long-term targets. Major revisions are recommended."
+  },
+  "6": {
+   "requirements": [
+    {
+     "requirement_id": "6.1.a",
+     "score": 1,
+     "evidence_quote": "Assets are used according to their design purpose.",
+     "finding": "Utilization policy is stated in one sentence without practices.",
+     "recommendation": "Discuss utilization policies and how utilization is monitored."
+    },
+    {
+     "requirement_id": "6.1.b",
+     "score": 2,
+     "evidence_quote": "Decisions to acquire, replace or decommission assets follow the Agency's multi-year program, which ranks projects by need and cost.",
+     "finding": "The decision process is referred to but not explained.",
+     "recommendation": "Describe the decision criteria and approval steps."
+    },
+    {
+     "requirement_id": "6.2.a",
+     "score": 2,
+     "evidence_quote": "The maintenance budget is about PHP 2.1 billion a year.",
+     "finding": "A current budget is given without a forward plan or forecast.",
+     "recommendation": "Present a multi-year maintenance plan with cost forecasts."
+    },
+    {
+     "requirement_id": "6.2.b",
+     "score": 1,
+     "evidence_quote": "Routine and preventive maintenance are funded every year.",
+     "finding": "Cost implications for maintaining the agreed service condition are not summarized.",
+     "recommendation": "Estimate the cost of maintaining assets at target levels of service and compare it with the budget."
+    },
+    {
+     "requirement_id": "6.3.a",
+     "score": 2,
+     "evidence_quote": "District offices carry out routine maintenance by administration and periodic maintenance by contract.",
+     "finding": "Practices are mentioned briefly.",
+     "recommendation": "Describe the maintenance program, cycles and standards by asset class."
+    },
+    {
+     "requirement_id": "6.4.a",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "Separate cost estimates for replacement, rehabilitation and upgrades are not provided.",
+     "recommendation": "Provide separate cost estimates for each."
+    },
+    {
+     "requirement_id": "6.4.b",
+     "score": 1,
+     "evidence_quote": "Eighteen assets past their useful life are scheduled for rehabilitation or replacement in 2027 to 2029.",
+     "finding": "Lifecycle information is limited to a schedule for assets past useful life.",
+     "recommendation": "Relate lifecycle stage and condition to the rehabilitation and replacement plan."
+    },
+    {
+     "requirement_id": "6.4.c",
+     "score": 2,
+     "evidence_quote": "Eighteen assets past their useful life",
+     "finding": "Age and lives are indicated only by the count of assets past useful life.",
+     "recommendation": "Present age and remaining useful life by asset class."
+    },
+    {
+     "requirement_id": "6.5.a",
+     "score": 1,
+     "evidence_quote": "New roads and bridges are proposed through the multi-year program.",
+     "finding": "The process for new asset requirements is not discussed.",
+     "recommendation": "Describe how new asset needs are assessed against demand and lifecycle costs."
+    },
+    {
+     "requirement_id": "6.6.a",
+     "score": 1,
+     "evidence_quote": "Disposal follows COA rules on unserviceable property.",
+     "finding": "Disposal criteria and a disposal plan are not provided.",
+     "recommendation": "Present disposal criteria and a schedule of assets for disposal."
+    }
+   ],
+   "overall_observation": "Section 6.0 covers each lifecycle stage in one or two sentences. Only a single maintenance budget figure is provided, with no forecasts or separate costs for rehabilitation, replacement and upgrades. Age and life information is limited to a count of assets past their useful life."
+  },
+  "7": {
+   "requirements": [
+    {
+     "requirement_id": "7.1.a",
+     "score": 1,
+     "evidence_quote": "Demand for roads grows with traffic.",
+     "finding": "One demand driver is mentioned without context or data.",
+     "recommendation": "Describe the key demand drivers, with traffic and economic data."
+    },
+    {
+     "requirement_id": "7.1.b",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not present population or demographic statistics and projections.",
+     "recommendation": "Present population and demographic projections for the areas served."
+    },
+    {
+     "requirement_id": "7.1.c",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not discuss development capacity or future development trends.",
+     "recommendation": "Discuss expected development trends, such as growth corridors and economic zones."
+    },
+    {
+     "requirement_id": "7.2.a",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not discuss demand issues in key areas or regions.",
+     "recommendation": "Identify regions with specific demand pressures."
+    },
+    {
+     "requirement_id": "7.2.b",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not discuss factors such as urbanization or the pandemic that affect growth and demand.",
+     "recommendation": "Discuss urbanization and other major factors affecting demand."
+    },
+    {
+     "requirement_id": "7.2.c",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not show how demand considers the impact of climate change.",
+     "recommendation": "Explain how climate change is expected to affect demand."
+    },
+    {
+     "requirement_id": "7.3.a",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not discuss capital initiatives to address growth.",
+     "recommendation": "Present key capital initiatives that respond to growth."
+    },
+    {
+     "requirement_id": "7.3.b",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not discuss sustainability in service planning and delivery.",
+     "recommendation": "Discuss how sustainability is considered in planning and delivery."
+    },
+    {
+     "requirement_id": "7.3.c",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not consider the economic sustainability of projects and assets.",
+     "recommendation": "Discuss lifecycle cost and economic viability of projects."
+    },
+    {
+     "requirement_id": "7.3.d",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not identify areas to be managed differently in response to demand.",
+     "recommendation": "Identify services or assets that will be managed differently as demand changes."
+    },
+    {
+     "requirement_id": "7.4.a",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not outline sustainable practices in the AMS.",
+     "recommendation": "Outline sustainable practices such as green materials or energy efficiency."
+    },
+    {
+     "requirement_id": "7.4.b",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not identify opportunities and challenges for sustainability.",
+     "recommendation": "Identify sustainability opportunities and challenges."
+    },
+    {
+     "requirement_id": "7.4.c",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not set goals against which sustainability progress can be measured.",
+     "recommendation": "Set measurable sustainability goals."
+    },
+    {
+     "requirement_id": "7.4.d",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not identify funding for sustainability projects.",
+     "recommendation": "Identify funding requirements for sustainability-aligned projects."
+    }
+   ],
+   "overall_observation": "Section 7.0 consists of a single sentence on traffic growth. Demand drivers, demographic projections, regional demand issues, climate change, capital initiatives and sustainability considerations are not discussed. The section needs to be written in full."
+  },
+  "8": {
+   "requirements": [
+    {
+     "requirement_id": "8.1.a",
+     "score": 1,
+     "evidence_quote": "Many assets are exposed to typhoons and flooding.",
+     "finding": "Hazards are named without asset locations or vulnerabilities.",
+     "recommendation": "Map assets against hazard zones and describe their vulnerabilities."
+    },
+    {
+     "requirement_id": "8.1.b",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not summarize past events and lessons learned.",
+     "recommendation": "Summarize recent disaster events, damage to assets and lessons learned."
+    },
+    {
+     "requirement_id": "8.1.c",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not describe a hazard assessment for asset planning.",
+     "recommendation": "Describe the hazard assessment method and data used."
+    },
+    {
+     "requirement_id": "8.1.d",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not describe a natural hazard criticality framework.",
+     "recommendation": "Present the criticality framework used to rank assets by hazard exposure."
+    },
+    {
+     "requirement_id": "8.1.e",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not describe the likely damage from natural events.",
+     "recommendation": "Estimate likely damage to assets from key hazards."
+    },
+    {
+     "requirement_id": "8.1.f",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not describe impacts on infrastructure and users.",
+     "recommendation": "Describe impacts on users, such as road closures and isolation of communities."
+    },
+    {
+     "requirement_id": "8.2.a",
+     "score": 1,
+     "evidence_quote": "Slope protection and drainage improvements are installed on some roads.",
+     "finding": "Existing measures are mentioned without an overall strategy.",
+     "recommendation": "Outline the strategies in place to manage natural hazard risk."
+    },
+    {
+     "requirement_id": "8.2.b",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not outline the Agency's disaster response and recovery roles.",
+     "recommendation": "Describe the Agency's roles in disaster response and recovery."
+    },
+    {
+     "requirement_id": "8.2.c",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not describe how top risks requiring investment are identified.",
+     "recommendation": "Describe the process for identifying top risks."
+    },
+    {
+     "requirement_id": "8.2.d",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not show how options for top risks are assessed and prioritized.",
+     "recommendation": "Assess options for top risks and recommend priority investments."
+    },
+    {
+     "requirement_id": "8.3.a",
+     "score": 1,
+     "evidence_quote": "Slope protection and drainage improvements are installed on some roads.",
+     "finding": "Programs are mentioned without objectives or needs.",
+     "recommendation": "State the objectives and needs of each resilience program."
+    },
+    {
+     "requirement_id": "8.3.b",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not discuss trade-offs between resilience and other programs.",
+     "recommendation": "Discuss trade-offs between resilience investment and other programs."
+    },
+    {
+     "requirement_id": "8.4.a",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not outline the emergency response process.",
+     "recommendation": "Outline the emergency response protocol."
+    },
+    {
+     "requirement_id": "8.4.b",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not describe roles at the different levels of the Agency.",
+     "recommendation": "Describe emergency roles of central, regional and district offices."
+    },
+    {
+     "requirement_id": "8.5.a",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not define the process for damage repair and reconstruction.",
+     "recommendation": "Define the repair and reconstruction planning process."
+    },
+    {
+     "requirement_id": "8.5.b",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not demonstrate capacity for post-event planning and execution.",
+     "recommendation": "Demonstrate post-event capacity, for example with past recovery examples."
+    },
+    {
+     "requirement_id": "8.6.a",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not discuss the NIIP and its impact.",
+     "recommendation": "Discuss the NIIP coverage of critical assets and its role in hazard management."
+    }
+   ],
+   "overall_observation": "Section 8.0 notes exposure to typhoons and flooding and some slope protection works, but lacks a hazard assessment, criticality framework, past event analysis, emergency response protocol, recovery planning and discussion of the NIIP. Major revisions are recommended, drawing on the Agency's DRRM Office."
+  },
+  "9": {
+   "requirements": [
+    {
+     "requirement_id": "9.1.a",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not describe risks faced by users of the Agency's infrastructure.",
+     "recommendation": "Describe user risks such as road safety and structural failure."
+    },
+    {
+     "requirement_id": "9.1.b",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not include a risk register.",
+     "recommendation": "Include a risk register with likelihood, consequence and owners."
+    },
+    {
+     "requirement_id": "9.1.c",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not assess management, planning, delivery and physical risks.",
+     "recommendation": "Assess all four risk categories."
+    },
+    {
+     "requirement_id": "9.1.d",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not describe the likely damage from key risks.",
+     "recommendation": "Describe likely damage from key risks."
+    },
+    {
+     "requirement_id": "9.1.e",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not describe impacts on infrastructure and users.",
+     "recommendation": "Describe impacts on users and services."
+    },
+    {
+     "requirement_id": "9.2.a",
+     "score": 1,
+     "evidence_quote": "The Agency manages risks through its quality management system.",
+     "finding": "A system is named without describing strategies.",
+     "recommendation": "Outline the strategies in place to manage infrastructure risk."
+    },
+    {
+     "requirement_id": "9.2.b",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not outline roles and responsibilities for managing risks.",
+     "recommendation": "Assign risk management roles and responsibilities."
+    },
+    {
+     "requirement_id": "9.2.c",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not describe how top risks are identified.",
+     "recommendation": "Describe the process for identifying top risks."
+    },
+    {
+     "requirement_id": "9.2.d",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not consider options for top risks or recommend priority investments.",
+     "recommendation": "Assess options and recommend priority investments."
+    },
+    {
+     "requirement_id": "9.3.a",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not discuss the NIIP in relation to infrastructure risks.",
+     "recommendation": "Discuss NIIP coverage and its role in infrastructure risk management."
+    }
+   ],
+   "overall_observation": "Section 9.0 is a single sentence referring to the quality management system. It has no risk register, risk categories, impact analysis or discussion of the NIIP. The section needs to be written in full."
+  },
+  "10": {
+   "requirements": [
+    {
+     "requirement_id": "10.1.a",
+     "score": 2,
+     "evidence_quote": "The Agency follows the Government Accounting Manual and values assets at acquisition cost less depreciation.",
+     "finding": "The accounting policy is stated, but financial data supporting the AAMP are not presented.",
+     "recommendation": "Present the financial data, such as asset values and budget history, that support the AAMP."
+    },
+    {
+     "requirement_id": "10.2.a",
+     "score": 1,
+     "evidence_quote": "The 2027 budget proposal includes routine maintenance, preventive maintenance, rehabilitation and the bridge program.",
+     "finding": "Budget items are listed without amounts or insurance and disposal costs.",
+     "recommendation": "Provide detailed budget amounts for maintenance, insurance, capital and disposal."
+    },
+    {
+     "requirement_id": "10.3.a",
+     "score": 1,
+     "evidence_quote": "The Agency uses its Quick Response Fund for emergency repairs.",
+     "finding": "One instrument is named without an overall approach.",
+     "recommendation": "Discuss the disaster risk financing approach, including the QRF, NIIP and other instruments."
+    },
+    {
+     "requirement_id": "10.4.a",
+     "score": 2,
+     "evidence_quote": "Operations and maintenance are estimated at PHP 2.1 billion a year for 2027 and 2028.",
+     "finding": "A cost estimate is given, but no funding strategy or replacement costs.",
+     "recommendation": "Add the funding strategy and cost estimates for replacement and disposal."
+    },
+    {
+     "requirement_id": "10.5.a",
+     "score": 1,
+     "evidence_quote": "Capital investment follows the Three-Year Rolling Infrastructure Program.",
+     "finding": "No cost estimates or funding strategy for capital investment are given.",
+     "recommendation": "Provide capital cost estimates and funding sources tied to LoS targets."
+    },
+    {
+     "requirement_id": "10.6.a",
+     "score": 0,
+     "evidence_quote": "Forecasts for 2027 to 2029 will be provided in the next AAMP.",
+     "finding": "Forecasted expenditure and performance are not included.",
+     "recommendation": "Include expenditure and performance forecasts in this AAMP."
+    },
+    {
+     "requirement_id": "10.7.a",
+     "score": 1,
+     "evidence_quote": "Forecasts assume constant prices.",
+     "finding": "One assumption is stated without the methodology.",
+     "recommendation": "Describe the forecasting methodology and all key assumptions."
+    }
+   ],
+   "overall_observation": "Section 10.0 follows the required structure but provides little financial data. Only an annual O&M estimate is given; there is no detailed budget, capital cost estimate, insurance cost, or forecast, and the forecasts are deferred to the next AAMP. Major revisions are recommended."
+  },
+  "11": {
+   "requirements": [
+    {
+     "requirement_id": "11.1.a",
+     "score": 1,
+     "evidence_quote": "The Agency will improve its asset data and maintenance planning.",
+     "finding": "Improvement areas are named without describing current AM practice.",
+     "recommendation": "Summarize current AM maturity and the improvements targeted for this AAMP cycle."
+    },
+    {
+     "requirement_id": "11.2.a",
+     "score": 1,
+     "evidence_quote": "The Agency answered the Maturity Assessment Questionnaire in 2026; results will be analyzed in the next AAMP.",
+     "finding": "The MAQ was answered but results are not presented.",
+     "recommendation": "Present the MAQ results and link them to improvement actions."
+    },
+    {
+     "requirement_id": "11.2.b",
+     "score": 0,
+     "evidence_quote": "",
+     "finding": "The AAMP does not describe how improvement items are identified and documented.",
+     "recommendation": "Describe the process for identifying and documenting improvement actions."
+    },
+    {
+     "requirement_id": "11.3.a",
+     "score": 0,
+     "evidence_quote": "results will be analyzed in the next AAMP",
+     "finding": "MAQ results are not used to identify or prioritize actions.",
+     "recommendation": "Prioritize improvement actions based on the MAQ results, with a timetable."
+    }
+   ],
+   "overall_observation": "Section 11.0 states broad improvement areas but does not present the MAQ results, improvement actions, priorities or a timetable. The Agency is advised to analyze its 2026 MAQ results and build the improvement plan around them."
+  }
+ }
+}
