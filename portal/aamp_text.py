@@ -12,7 +12,7 @@ from . import rubric
 TEMPLATE_SECTIONS = {s["number"]: s["title"] for s in rubric.sections()}
 TEMPLATE_SECTIONS.update({12: "Annexes", 13: "Glossary of Terms"})
 # Words that identify each main heading even when agencies rename it
-# (e.g. "State of DPWH Assets").
+# (e.g. "State of [Agency] Assets" with the agency name filled in).
 HEADING_KEYS = {
     1: ["executive summary"], 2: ["introduction"], 3: ["asset management practice"],
     4: ["state of", "assets"], 5: ["levels of service", "level of service"],
