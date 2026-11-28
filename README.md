@@ -43,7 +43,7 @@ Sample result: on the made-up Sample Infrastructure Agency AAMP, the saved AI re
 
 ```bash
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
+pip install -r requirements-dev.txt
 pytest -q                                               # offline checks, no key needed
 streamlit run app/streamlit_app.py                      # opens http://localhost:8501
 ```
@@ -56,6 +56,16 @@ For live AI calls, paste a Claude API key in the sidebar (kept for that browser 
 2. Repository `latsandoval1999/PGAMP`, branch `main`, main file `app/streamlit_app.py`.
 3. Leave **Advanced settings → Secrets** empty to use code-only mode plus saved AI runs. Add `ANTHROPIC_API_KEY = "sk-ant-..."` only if you buy API credits for live AI calls.
 4. Before uploading real agency files to the live app, set it to private: app **Settings → Sharing → Only specific people can view this app**. Uploaded files stay on the server until the app restarts and can be seen by anyone who can open the app.
+
+## Staying within free-tier limits
+
+Streamlit Community Cloud gives an app 690 MB to 2.7 GB of memory and puts it to sleep after 12 hours without visitors ([limits](https://docs.streamlit.io/deploy/streamlit-community-cloud/manage-your-app#app-resources-and-limits)). GitHub warns at 50 MB per file, blocks files over 100 MB and recommends repositories under 1 GB ([limits](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github)). The app is built to stay well inside these:
+
+- Uploads are capped at 25 MB (`.streamlit/config.toml`). PDF text is read page by page, with each page's memory freed, up to 400 pages.
+- AI calls are logged to a small file that trims itself at 1 MB.
+- Package versions are pinned in `requirements.txt` so a new release cannot break the live app; test tools are in `requirements-dev.txt`.
+- `tests/test_limits.py` fails if any tracked file passes 5 MB, the repository passes 50 MB, or a PDF, Word, PowerPoint, Excel or secrets file is committed. Run `pytest -q` before every push.
+- If the app sleeps, the first visitor wakes it with one click; it takes about a minute.
 
 ## Real agency data
 

@@ -22,6 +22,14 @@ ROLES = {
 }
 
 
+PAGES = {}  # pages this role may open, filled by streamlit_app.py
+
+
+def link(key, label, icon=None):
+    if key in PAGES:
+        st.page_link(PAGES[key], label=label, icon=icon)
+
+
 def state():
     if "portal" not in st.session_state:
         st.session_state.portal = store.load()
@@ -56,12 +64,49 @@ def ai_on():
     return llm.available()
 
 
-def header(title, subtitle=None):
-    st.markdown(f"<div style='font-size:0.85rem;color:#6b6b6b;letter-spacing:.04em;text-transform:uppercase'>"
-                f"{config.APP_NAME} · {config.APP_EXPANSION}</div>", unsafe_allow_html=True)
+CSS = """
+<style>
+.block-container {padding-top: 3.2rem; max-width: 1240px;}
+h1 {letter-spacing: -0.02em;}
+.pg-eyebrow {font-size: .78rem; font-weight: 600; color: #1D4ED8; letter-spacing: .08em; text-transform: uppercase; margin-bottom: .2rem;}
+.pg-sub {color: #475569; font-size: 1.02rem; margin-top: -.6rem; margin-bottom: 1rem;}
+.pg-hero {background: linear-gradient(135deg, #0F2A4A 0%, #1D4ED8 100%); color: #F8FAFC; border-radius: 1rem;
+          padding: 1.8rem 2rem; margin-bottom: 1.2rem;}
+.pg-hero h2 {color: #FFFFFF; margin: 0 0 .4rem 0; font-size: 1.9rem; letter-spacing: -0.02em;}
+.pg-hero p {color: #DBEAFE; margin: 0; font-size: 1.02rem; max-width: 60rem;}
+.pg-pill {display: inline-block; font-size: .75rem; font-weight: 600; padding: .15rem .6rem; border-radius: 999px;
+          background: #DBEAFE; color: #1E3A8A; margin-right: .35rem;}
+.pg-pill.ai {background: #FEF3C7; color: #92400E;}
+.pg-pill.code {background: #DCFCE7; color: #166534;}
+.pg-card {background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: .9rem; padding: 1.1rem 1.2rem; height: 100%;
+          box-shadow: 0 1px 2px rgba(15, 23, 42, .04);}
+.pg-card h4 {margin: .1rem 0 .35rem 0; font-size: 1.05rem;}
+.pg-card p {color: #475569; font-size: .92rem; margin: 0 0 .5rem 0;}
+.pg-num {display: inline-flex; align-items: center; justify-content: center; width: 1.7rem; height: 1.7rem;
+         border-radius: 999px; background: #1D4ED8; color: #fff; font-weight: 700; font-size: .85rem; margin-right: .5rem;}
+[data-testid="stMetric"] {background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: .9rem; padding: .8rem 1rem;}
+[data-testid="stSidebar"] .pg-side-title {color: #FFFFFF; font-weight: 700; font-size: 1.15rem; margin-bottom: .1rem;}
+[data-testid="stSidebar"] .pg-side-sub {color: #BFD3EE; font-size: .8rem; line-height: 1.35;}
+</style>
+"""
+
+
+def style():
+    st.markdown(CSS, unsafe_allow_html=True)
+
+
+def header(title, subtitle=None, eyebrow=None):
+    st.markdown(f"<div class='pg-eyebrow'>{eyebrow or config.APP_NAME}</div>", unsafe_allow_html=True)
     st.title(title)
     if subtitle:
-        st.caption(subtitle)
+        st.markdown(f"<div class='pg-sub'>{subtitle}</div>", unsafe_allow_html=True)
+
+
+def card(title, body, pills=(), num=None):
+    """A static info card (HTML). pills: list of (text, kind) with kind in '', 'ai', 'code'."""
+    p = "".join(f"<span class='pg-pill {k}'>{t}</span>" for t, k in pills)
+    n = f"<span class='pg-num'>{num}</span>" if num is not None else ""
+    st.markdown(f"<div class='pg-card'><h4>{n}{title}</h4><p>{body}</p>{p}</div>", unsafe_allow_html=True)
 
 
 def mode_picker(key, label="Mode"):

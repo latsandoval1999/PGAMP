@@ -22,13 +22,19 @@ HEADING_KEYS = {
 }
 
 
+MAX_PAGES = 400  # an AAMP is about 80 pages; the cap protects the app's memory
+
+
 def extract_text(file_or_path, name=""):
     name = (name or getattr(file_or_path, "name", str(file_or_path))).lower()
     data = file_or_path.read() if hasattr(file_or_path, "read") else open(file_or_path, "rb").read()
     if name.endswith(".pdf"):
         import pdfplumber
+        pages = []
         with pdfplumber.open(io.BytesIO(data)) as pdf:
-            pages = [(p.extract_text() or "") for p in pdf.pages]
+            for p in pdf.pages[:MAX_PAGES]:
+                pages.append(p.extract_text() or "")
+                p.flush_cache()  # free each page's parsed objects; keeps memory flat on Streamlit Cloud
         return "\n".join(f"{t}\n[[page {i+1}]]" for i, t in enumerate(pages))
     if name.endswith(".docx"):
         import docx

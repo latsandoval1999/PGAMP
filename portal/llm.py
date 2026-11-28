@@ -14,6 +14,8 @@ from datetime import datetime, timezone
 from .config import DEFAULT_MODEL, LOCAL, PRICES
 
 LOG = LOCAL / "runs.jsonl"
+LOG_MAX_BYTES = 1_000_000
+LOG_KEEP_LINES = 500
 
 
 def api_key():
@@ -58,6 +60,9 @@ def _log(rec):
         LOG.parent.mkdir(parents=True, exist_ok=True)
         with LOG.open("a") as f:
             f.write(json.dumps(rec) + "\n")
+        if LOG.stat().st_size > LOG_MAX_BYTES:  # keep the log small on Streamlit Cloud's disk
+            lines = LOG.read_text().splitlines()[-LOG_KEEP_LINES:]
+            LOG.write_text("\n".join(lines) + "\n")
     except Exception:
         pass
 
