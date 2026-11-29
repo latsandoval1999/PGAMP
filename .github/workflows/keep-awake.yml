@@ -1,0 +1,54 @@
+# Visits the deployed PGAMP Portal every 6 hours so Streamlit Community Cloud
+# (which sleeps apps after 12 hours without visitors) keeps it awake.
+# Stops doing anything after 31 December 2026 (Manila time).
+# App address: https://pgamp-prototype.streamlit.app, or override with repository variable APP_URL.
+name: Keep app awake
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"   # every 6 hours, at minute 17 (UTC)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  visit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check end date and app address
+        id: gate
+        env:
+          APP_URL: ${{ vars.APP_URL || 'https://pgamp-prototype.streamlit.app' }}
+        run: |
+          today=$(TZ=Asia/Manila date +%Y%m%d)
+          if [ "$today" -gt 20261231 ]; then
+            echo "Past 31 December 2026; nothing to do."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          elif [ -z "$APP_URL" ]; then
+            echo "::warning::Repository variable APP_URL is not set; skipping."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.gate.outputs.run == 'true'
+
+      - uses: actions/setup-python@v5
+        if: steps.gate.outputs.run == 'true'
+        with:
+          python-version: "3.12"
+
+      - name: Install headless browser
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          pip install playwright==1.48.0
+          python -m playwright install --with-deps chromium
+
+      - name: Visit the app
+        if: steps.gate.outputs.run == 'true'
+        env:
+          APP_URL: ${{ vars.APP_URL || 'https://pgamp-prototype.streamlit.app' }}
+        run: python scripts/keep_awake.py "$APP_URL"
