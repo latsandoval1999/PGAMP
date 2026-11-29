@@ -1,7 +1,7 @@
 # Visits the deployed PGAMP Portal every 6 hours so Streamlit Community Cloud
 # (which sleeps apps after 12 hours without visitors) keeps it awake.
 # Stops doing anything after 31 December 2026 (Manila time).
-# Set the app address once: Settings > Secrets and variables > Actions > Variables > APP_URL.
+# App address: https://pgamp-prototype.streamlit.app, or override with repository variable APP_URL.
 name: Keep app awake
 
 on:
@@ -20,7 +20,7 @@ jobs:
       - name: Check end date and app address
         id: gate
         env:
-          APP_URL: ${{ vars.APP_URL }}
+          APP_URL: ${{ vars.APP_URL || 'https://pgamp-prototype.streamlit.app' }}
         run: |
           today=$(TZ=Asia/Manila date +%Y%m%d)
           if [ "$today" -gt 20261231 ]; then
@@ -50,5 +50,5 @@ jobs:
       - name: Visit the app
         if: steps.gate.outputs.run == 'true'
         env:
-          APP_URL: ${{ vars.APP_URL }}
+          APP_URL: ${{ vars.APP_URL || 'https://pgamp-prototype.streamlit.app' }}
         run: python scripts/keep_awake.py "$APP_URL"

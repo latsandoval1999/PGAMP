@@ -69,7 +69,7 @@ Streamlit Community Cloud gives an app 690 MB to 2.7 GB of memory and puts it to
 
 ### Keeping the app awake until 31 December 2026
 
-`.github/workflows/keep-awake.yml` opens the live app in a headless browser every 6 hours (well inside the 12-hour sleep window) and presses the wake button if the app is asleep. It does nothing after 31 December 2026, Manila time. To turn it on, add the app address once: repository **Settings → Secrets and variables → Actions → Variables → New repository variable**, name `APP_URL`, value e.g. `https://<your-app>.streamlit.app`. Run it by hand from the **Actions** tab (**Keep app awake → Run workflow**) to check it. It only works while the app is public; a private app needs a person to sign in. GitHub turns scheduled workflows off after 60 days with no commits to the repository.
+`.github/workflows/keep-awake.yml` opens the live app in a headless browser every 6 hours (well inside the 12-hour sleep window) and presses the wake button if the app is asleep. It does nothing after 31 December 2026, Manila time. It visits `https://pgamp-prototype.streamlit.app`; if the app moves, set a repository variable `APP_URL` (**Settings → Secrets and variables → Actions → Variables**) to the new address. Run it by hand from the **Actions** tab (**Keep app awake → Run workflow**) to check it. It only works while the app is public; a private app needs a person to sign in. GitHub turns scheduled workflows off after 60 days with no commits to the repository.
 
 ## Real agency data
 
