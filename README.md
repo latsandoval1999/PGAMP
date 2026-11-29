@@ -67,6 +67,10 @@ Streamlit Community Cloud gives an app 690 MB to 2.7 GB of memory and puts it to
 - `tests/test_limits.py` fails if any tracked file passes 5 MB, the repository passes 50 MB, or a PDF, Word, PowerPoint, Excel or secrets file is committed. Run `pytest -q` before every push.
 - If the app sleeps, the first visitor wakes it with one click; it takes about a minute.
 
+### Keeping the app awake until 31 December 2026
+
+`.github/workflows/keep-awake.yml` opens the live app in a headless browser every 6 hours (well inside the 12-hour sleep window) and presses the wake button if the app is asleep. It does nothing after 31 December 2026, Manila time. To turn it on, add the app address once: repository **Settings → Secrets and variables → Actions → Variables → New repository variable**, name `APP_URL`, value e.g. `https://<your-app>.streamlit.app`. Run it by hand from the **Actions** tab (**Keep app awake → Run workflow**) to check it. It only works while the app is public; a private app needs a person to sign in. GitHub turns scheduled workflows off after 60 days with no commits to the repository.
+
 ## Real agency data
 
 Agency AAMPs, NARS templates and review results are sensitive. In the portal they are uploaded during a session and kept in that session; the optional local copy goes to `data/local/`, which is git-ignored, as are all PDF and Word files. Do not commit real agency files to this public repository.
