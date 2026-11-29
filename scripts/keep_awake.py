@@ -30,13 +30,15 @@ def main(url: str) -> int:
         else:
             print("App is awake; the visit resets the 12-hour sleep timer.")
         try:
-            # The app itself loads in an iframe on streamlit.app.
-            page.wait_for_selector("iframe", timeout=60_000)
+            # The app itself loads in an iframe titled "streamlitApp" (the sleep page only has a status iframe).
+            page.wait_for_selector('iframe[title="streamlitApp"]', state="attached", timeout=60_000)
             print("App page loaded.")
+            ok = True
         except PlaywrightTimeout:
-            print("Warning: the app frame did not appear; check the app in a browser.")
+            print("The app frame did not appear; check the app in a browser.")
+            ok = False
         browser.close()
-    return 0
+    return 0 if ok else 1  # a failed run makes GitHub email the repo owner
 
 
 if __name__ == "__main__":
